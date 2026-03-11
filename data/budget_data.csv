@@ -1,0 +1,1001 @@
+id,date,department,category,vendor,amount,description,bidders_count,risk_score
+TX-10000,2025-04-04,Social Welfare,Maintenance,Modern Roads Co,39508.23,Purchase of Maintenance for Social Welfare,4,0
+TX-10001,2025-05-29,Social Welfare,Maintenance,Global Tech Ltd,28658.55,Purchase of Maintenance for Social Welfare,5,0
+TX-10002,2025-07-17,Defense,Supplies,Urban Builders Inc,444312.05,Purchase of Supplies for Defense,4,0
+TX-10003,2025-09-27,Healthcare,Maintenance,HealCare Solutions,439450.12,Purchase of Maintenance for Healthcare,4,0
+TX-10004,2025-07-24,Agriculture,New Construction,HealCare Solutions,351463.57,Purchase of New Construction for Agriculture,4,0
+TX-10005,2025-09-01,Healthcare,Equipment,Swift Logistics,54051.52,Purchase of Equipment for Healthcare,1,0
+TX-10006,2025-05-27,Infrastructure,Supplies,EduSource Group,465946.58,Purchase of Supplies for Infrastructure,5,0
+TX-10007,2025-01-28,Healthcare,Consulting Services,EduSource Group,298586.71,Purchase of Consulting Services for Healthcare,4,0
+TX-10008,2025-04-17,Social Welfare,New Construction,HealCare Solutions,326883.43,Purchase of New Construction for Social Welfare,4,0
+TX-10009,2025-09-11,Education,New Construction,Global Tech Ltd,344546.53,Purchase of New Construction for Education,5,0
+TX-10010,2025-01-22,Agriculture,New Construction,Urban Builders Inc,409195.64,Purchase of New Construction for Agriculture,2,0
+TX-10011,2025-05-28,Social Welfare,Maintenance,EduSource Group,69322.75,Purchase of Maintenance for Social Welfare,1,0
+TX-10012,2025-10-29,Social Welfare,Consulting Services,Swift Logistics,269983.89,Purchase of Consulting Services for Social Welfare,5,0
+TX-10013,2025-03-26,Healthcare,Supplies,Modern Roads Co,79202.42,Purchase of Supplies for Healthcare,4,0
+TX-10014,2025-04-20,Healthcare,Maintenance,EduSource Group,81565.47,Purchase of Maintenance for Healthcare,4,0
+TX-10015,2025-09-26,Healthcare,Equipment,Urban Builders Inc,184751.99,Purchase of Equipment for Healthcare,4,0
+TX-10016,2025-05-04,Infrastructure,Supplies,EduSource Group,75090.93,Purchase of Supplies for Infrastructure,5,0
+TX-10017,2025-12-06,Defense,Maintenance,HealCare Solutions,123844.78,Purchase of Maintenance for Defense,1,0
+TX-10018,2025-10-07,Infrastructure,Maintenance,Global Tech Ltd,22527.7,Purchase of Maintenance for Infrastructure,1,0
+TX-10019,2025-10-23,Agriculture,Supplies,Global Tech Ltd,68730.54,Purchase of Supplies for Agriculture,5,0
+TX-10020,2025-08-07,Social Welfare,Consulting Services,HealCare Solutions,317956.9,Purchase of Consulting Services for Social Welfare,2,0
+TX-10021,2025-04-28,Education,Equipment,HealCare Solutions,341933.25,Purchase of Equipment for Education,5,0
+TX-10022,2025-04-19,Agriculture,Equipment,HealCare Solutions,363313.16,Purchase of Equipment for Agriculture,2,0
+TX-10023,2025-12-13,Social Welfare,Equipment,Modern Roads Co,165414.71,Purchase of Equipment for Social Welfare,1,0
+TX-10024,2025-06-28,Agriculture,New Construction,Global Tech Ltd,74673.31,Purchase of New Construction for Agriculture,4,0
+TX-10025,2025-08-19,Education,Supplies,Swift Logistics,298750.59,Purchase of Supplies for Education,5,0
+TX-10026,2025-08-23,Defense,New Construction,Modern Roads Co,334037.46,Purchase of New Construction for Defense,2,0
+TX-10027,2025-11-25,Social Welfare,New Construction,Modern Roads Co,297057.39,Purchase of New Construction for Social Welfare,2,0
+TX-10028,2025-10-19,Agriculture,New Construction,HealCare Solutions,309382.11,Purchase of New Construction for Agriculture,1,0
+TX-10029,2025-02-03,Defense,Consulting Services,Global Tech Ltd,273688.29,Purchase of Consulting Services for Defense,5,0
+TX-10030,2025-10-13,Social Welfare,Maintenance,Swift Logistics,142521.62,Purchase of Maintenance for Social Welfare,2,0
+TX-10031,2025-10-09,Defense,Consulting Services,EduSource Group,274966.12,Purchase of Consulting Services for Defense,5,0
+TX-10032,2025-06-26,Healthcare,Supplies,Urban Builders Inc,420329.53,Purchase of Supplies for Healthcare,4,0
+TX-10033,2025-03-01,Healthcare,New Construction,EduSource Group,259015.92,Purchase of New Construction for Healthcare,3,0
+TX-10034,2025-06-15,Infrastructure,Supplies,Shadow Consulting,49500.0,Purchase of Supplies for Infrastructure,1,0
+TX-10035,2025-08-22,Healthcare,Maintenance,HealCare Solutions,456681.02,Purchase of Maintenance for Healthcare,4,0
+TX-10036,2025-01-22,Infrastructure,Consulting Services,HealCare Solutions,480344.05,Purchase of Consulting Services for Infrastructure,5,0
+TX-10037,2025-01-29,Infrastructure,Maintenance,Swift Logistics,443138.78,Purchase of Maintenance for Infrastructure,4,0
+TX-10038,2025-12-13,Social Welfare,Supplies,HealCare Solutions,250000.0,Purchase of Supplies for Social Welfare,5,0
+TX-10039,2025-07-26,Education,New Construction,Global Tech Ltd,152727.72,Purchase of New Construction for Education,3,0
+TX-10040,2025-05-21,Infrastructure,Maintenance,Urban Builders Inc,45074.91,Purchase of Maintenance for Infrastructure,3,0
+TX-10041,2025-10-25,Social Welfare,Supplies,EduSource Group,481686.89,Purchase of Supplies for Social Welfare,2,0
+TX-10042,2025-04-08,Education,Consulting Services,Global Tech Ltd,343102.42,Purchase of Consulting Services for Education,5,0
+TX-10043,2025-04-23,Defense,Equipment,Modern Roads Co,105586.33,Purchase of Equipment for Defense,1,0
+TX-10044,2025-08-08,Social Welfare,Maintenance,Modern Roads Co,8560.53,Purchase of Maintenance for Social Welfare,1,0
+TX-10045,2025-05-29,Education,New Construction,Swift Logistics,186968.13,Purchase of New Construction for Education,3,0
+TX-10046,2025-08-15,Social Welfare,Maintenance,HealCare Solutions,474682.69,Purchase of Maintenance for Social Welfare,2,0
+TX-10047,2025-03-05,Defense,Consulting Services,HealCare Solutions,47348.38,Purchase of Consulting Services for Defense,2,0
+TX-10048,2025-03-07,Social Welfare,Supplies,Global Tech Ltd,347402.7,Purchase of Supplies for Social Welfare,4,0
+TX-10049,2025-06-17,Agriculture,Maintenance,EduSource Group,56019.83,Purchase of Maintenance for Agriculture,5,0
+TX-10050,2025-12-24,Infrastructure,Equipment,Global Tech Ltd,199072.24,Purchase of Equipment for Infrastructure,1,0
+TX-10051,2025-01-30,Defense,Supplies,Urban Builders Inc,471068.16,Purchase of Supplies for Defense,2,0
+TX-10052,2025-05-05,Agriculture,Equipment,Modern Roads Co,279154.43,Purchase of Equipment for Agriculture,2,0
+TX-10053,2025-01-25,Social Welfare,Equipment,Modern Roads Co,120003.98,Purchase of Equipment for Social Welfare,5,0
+TX-10054,2025-10-10,Defense,Consulting Services,Global Tech Ltd,285975.0,Purchase of Consulting Services for Defense,3,0
+TX-10055,2025-10-04,Infrastructure,Equipment,Global Tech Ltd,165310.13,Purchase of Equipment for Infrastructure,2,0
+TX-10056,2025-10-21,Social Welfare,Consulting Services,Modern Roads Co,499949.53,Purchase of Consulting Services for Social Welfare,2,0
+TX-10057,2025-06-15,Agriculture,Supplies,Shadow Consulting,49500.0,Purchase of Supplies for Agriculture,1,0
+TX-10058,2025-11-19,Social Welfare,Maintenance,Modern Roads Co,484629.17,Purchase of Maintenance for Social Welfare,1,0
+TX-10059,2025-06-02,Defense,Consulting Services,Global Tech Ltd,356889.47,Purchase of Consulting Services for Defense,4,0
+TX-10060,2025-10-11,Agriculture,Consulting Services,Modern Roads Co,500000.0,Purchase of Consulting Services for Agriculture,2,0
+TX-10061,2025-09-16,Education,New Construction,Urban Builders Inc,301455.03,Purchase of New Construction for Education,3,0
+TX-10062,2025-12-01,Defense,Supplies,HealCare Solutions,256112.98,Purchase of Supplies for Defense,4,0
+TX-10063,2025-05-08,Healthcare,New Construction,Global Tech Ltd,246297.29,Purchase of New Construction for Healthcare,1,0
+TX-10064,2025-01-20,Agriculture,New Construction,Modern Roads Co,383617.29,Purchase of New Construction for Agriculture,3,0
+TX-10065,2025-03-18,Agriculture,Maintenance,Global Tech Ltd,251586.49,Purchase of Maintenance for Agriculture,1,0
+TX-10066,2025-08-26,Social Welfare,Consulting Services,EduSource Group,48620.27,Purchase of Consulting Services for Social Welfare,5,0
+TX-10067,2025-10-02,Agriculture,Maintenance,Urban Builders Inc,398970.53,Purchase of Maintenance for Agriculture,5,0
+TX-10068,2025-01-11,Defense,Equipment,Modern Roads Co,185532.26,Purchase of Equipment for Defense,4,0
+TX-10069,2025-06-22,Agriculture,Consulting Services,Urban Builders Inc,373038.44,Purchase of Consulting Services for Agriculture,5,0
+TX-10070,2025-04-18,Defense,Supplies,Global Tech Ltd,104175.18,Purchase of Supplies for Defense,4,0
+TX-10071,2025-09-05,Healthcare,Equipment,HealCare Solutions,331071.89,Purchase of Equipment for Healthcare,3,0
+TX-10072,2025-07-11,Healthcare,Maintenance,Global Tech Ltd,239626.78,Purchase of Maintenance for Healthcare,1,0
+TX-10073,2025-09-28,Education,Supplies,Modern Roads Co,363294.72,Purchase of Supplies for Education,1,0
+TX-10074,2025-06-15,Infrastructure,Consulting Services,Shadow Consulting,49500.0,Purchase of Consulting Services for Infrastructure,1,0
+TX-10075,2025-09-01,Agriculture,Consulting Services,HealCare Solutions,109005.1,Purchase of Consulting Services for Agriculture,5,0
+TX-10076,2025-07-14,Social Welfare,Consulting Services,Urban Builders Inc,5217.73,Purchase of Consulting Services for Social Welfare,2,0
+TX-10077,2025-12-27,Social Welfare,Supplies,Modern Roads Co,91830.83,Purchase of Supplies for Social Welfare,1,0
+TX-10078,2025-12-23,Agriculture,Equipment,Swift Logistics,120087.9,Purchase of Equipment for Agriculture,3,0
+TX-10079,2025-09-19,Defense,Equipment,Urban Builders Inc,435646.79,Purchase of Equipment for Defense,5,0
+TX-10080,2025-03-29,Defense,Maintenance,EduSource Group,222027.42,Purchase of Maintenance for Defense,2,0
+TX-10081,2025-10-06,Infrastructure,Maintenance,EduSource Group,245988.68,Purchase of Maintenance for Infrastructure,3,0
+TX-10082,2025-12-15,Education,New Construction,Swift Logistics,107828.54,Purchase of New Construction for Education,2,0
+TX-10083,2025-04-27,Social Welfare,New Construction,Swift Logistics,402819.23,Purchase of New Construction for Social Welfare,3,0
+TX-10084,2025-11-04,Education,Equipment,Global Tech Ltd,13559.69,Purchase of Equipment for Education,5,0
+TX-10085,2025-08-27,Defense,New Construction,Swift Logistics,23194.53,Purchase of New Construction for Defense,4,0
+TX-10086,2025-04-05,Education,Equipment,Global Tech Ltd,83504.67,Purchase of Equipment for Education,4,0
+TX-10087,2025-06-25,Social Welfare,Maintenance,HealCare Solutions,250000.0,Purchase of Maintenance for Social Welfare,2,0
+TX-10088,2025-02-10,Agriculture,New Construction,Modern Roads Co,151124.98,Purchase of New Construction for Agriculture,1,0
+TX-10089,2025-09-13,Defense,Maintenance,Urban Builders Inc,331335.62,Purchase of Maintenance for Defense,5,0
+TX-10090,2025-01-27,Social Welfare,New Construction,Urban Builders Inc,328661.98,Purchase of New Construction for Social Welfare,1,0
+TX-10091,2025-07-10,Agriculture,Equipment,EduSource Group,298807.6,Purchase of Equipment for Agriculture,4,0
+TX-10092,2025-09-20,Education,Equipment,Urban Builders Inc,500000.0,Purchase of Equipment for Education,2,0
+TX-10093,2025-04-01,Education,Equipment,Global Tech Ltd,480889.18,Purchase of Equipment for Education,3,0
+TX-10094,2025-07-02,Education,Consulting Services,EduSource Group,175517.25,Purchase of Consulting Services for Education,4,0
+TX-10095,2025-11-11,Agriculture,New Construction,HealCare Solutions,183234.0,Purchase of New Construction for Agriculture,1,0
+TX-10096,2025-12-19,Defense,Supplies,HealCare Solutions,435300.64,Purchase of Supplies for Defense,5,0
+TX-10097,2025-11-02,Infrastructure,Supplies,EduSource Group,92085.58,Purchase of Supplies for Infrastructure,4,0
+TX-10098,2025-09-08,Social Welfare,Consulting Services,Swift Logistics,196546.53,Purchase of Consulting Services for Social Welfare,3,0
+TX-10099,2025-06-29,Healthcare,Supplies,EduSource Group,19093.1,Purchase of Supplies for Healthcare,5,0
+TX-10100,2025-07-16,Healthcare,Supplies,Modern Roads Co,392899.15,Purchase of Supplies for Healthcare,5,0
+TX-10101,2025-10-07,Agriculture,New Construction,EduSource Group,276543.51,Purchase of New Construction for Agriculture,2,0
+TX-10102,2025-03-16,Infrastructure,Consulting Services,Global Tech Ltd,139272.58,Purchase of Consulting Services for Infrastructure,1,0
+TX-10103,2025-07-07,Social Welfare,New Construction,Swift Logistics,419221.08,Purchase of New Construction for Social Welfare,1,0
+TX-10104,2025-01-23,Defense,Consulting Services,Swift Logistics,110939.85,Purchase of Consulting Services for Defense,4,0
+TX-10105,2025-05-09,Healthcare,New Construction,Global Tech Ltd,66915.06,Purchase of New Construction for Healthcare,2,0
+TX-10106,2025-10-19,Healthcare,Consulting Services,Global Tech Ltd,95229.82,Purchase of Consulting Services for Healthcare,5,0
+TX-10107,2025-05-02,Agriculture,Consulting Services,Urban Builders Inc,469691.13,Purchase of Consulting Services for Agriculture,3,0
+TX-10108,2025-07-25,Infrastructure,Consulting Services,Swift Logistics,32711.32,Purchase of Consulting Services for Infrastructure,3,0
+TX-10109,2025-08-01,Education,Supplies,Modern Roads Co,167776.84,Purchase of Supplies for Education,2,0
+TX-10110,2025-09-09,Social Welfare,Supplies,HealCare Solutions,167651.65,Purchase of Supplies for Social Welfare,2,0
+TX-10111,2025-01-27,Education,Maintenance,Modern Roads Co,396302.32,Purchase of Maintenance for Education,2,0
+TX-10112,2025-04-21,Social Welfare,Supplies,Global Tech Ltd,479403.48,Purchase of Supplies for Social Welfare,4,0
+TX-10113,2025-06-06,Agriculture,Equipment,Swift Logistics,414343.16,Purchase of Equipment for Agriculture,1,0
+TX-10114,2025-12-15,Healthcare,New Construction,EduSource Group,226285.13,Purchase of New Construction for Healthcare,1,0
+TX-10115,2025-06-27,Social Welfare,Equipment,Modern Roads Co,98235.67,Purchase of Equipment for Social Welfare,4,0
+TX-10116,2025-02-02,Agriculture,Maintenance,Urban Builders Inc,448280.22,Purchase of Maintenance for Agriculture,1,0
+TX-10117,2025-03-12,Agriculture,Equipment,Urban Builders Inc,373657.6,Purchase of Equipment for Agriculture,5,0
+TX-10118,2025-10-29,Infrastructure,Maintenance,Swift Logistics,15052.46,Purchase of Maintenance for Infrastructure,3,0
+TX-10119,2025-12-18,Defense,Maintenance,Global Tech Ltd,458187.95,Purchase of Maintenance for Defense,5,0
+TX-10120,2025-04-14,Education,Supplies,Urban Builders Inc,103166.53,Purchase of Supplies for Education,5,0
+TX-10121,2025-03-14,Education,New Construction,Global Tech Ltd,229182.15,Purchase of New Construction for Education,5,0
+TX-10122,2025-06-28,Agriculture,Supplies,Swift Logistics,435118.01,Purchase of Supplies for Agriculture,1,0
+TX-10123,2025-05-20,Healthcare,Maintenance,EduSource Group,436132.53,Purchase of Maintenance for Healthcare,3,0
+TX-10124,2025-08-23,Infrastructure,Maintenance,Global Tech Ltd,319816.79,Purchase of Maintenance for Infrastructure,3,0
+TX-10125,2025-09-16,Defense,Consulting Services,Modern Roads Co,222555.1,Purchase of Consulting Services for Defense,1,0
+TX-10126,2025-08-30,Agriculture,Equipment,EduSource Group,49052.15,Purchase of Equipment for Agriculture,4,0
+TX-10127,2025-06-15,Healthcare,Consulting Services,Shadow Consulting,49500.0,Purchase of Consulting Services for Healthcare,2,0
+TX-10128,2025-04-06,Healthcare,Maintenance,Swift Logistics,447056.39,Purchase of Maintenance for Healthcare,5,0
+TX-10129,2025-08-19,Defense,Maintenance,EduSource Group,143291.24,Purchase of Maintenance for Defense,2,0
+TX-10130,2025-12-28,Defense,Maintenance,Swift Logistics,270318.04,Purchase of Maintenance for Defense,3,0
+TX-10131,2025-05-04,Defense,New Construction,EduSource Group,285020.54,Purchase of New Construction for Defense,4,0
+TX-10132,2025-03-07,Education,Maintenance,Urban Builders Inc,161856.06,Purchase of Maintenance for Education,4,0
+TX-10133,2025-01-05,Social Welfare,Consulting Services,EduSource Group,468942.56,Purchase of Consulting Services for Social Welfare,4,0
+TX-10134,2025-04-07,Social Welfare,New Construction,Urban Builders Inc,45799.36,Purchase of New Construction for Social Welfare,5,0
+TX-10135,2025-05-09,Infrastructure,Consulting Services,HealCare Solutions,364649.55,Purchase of Consulting Services for Infrastructure,1,0
+TX-10136,2025-04-06,Infrastructure,Supplies,HealCare Solutions,35904.43,Purchase of Supplies for Infrastructure,2,0
+TX-10137,2025-04-16,Healthcare,Equipment,Modern Roads Co,62352.38,Purchase of Equipment for Healthcare,2,0
+TX-10138,2025-06-09,Defense,Supplies,Urban Builders Inc,71279.82,Purchase of Supplies for Defense,4,0
+TX-10139,2025-08-24,Infrastructure,Consulting Services,Urban Builders Inc,498042.2,Purchase of Consulting Services for Infrastructure,4,0
+TX-10140,2025-04-13,Healthcare,Equipment,Swift Logistics,147649.48,Purchase of Equipment for Healthcare,4,0
+TX-10141,2025-08-18,Education,Maintenance,Global Tech Ltd,403913.04,Purchase of Maintenance for Education,3,0
+TX-10142,2025-07-15,Infrastructure,Equipment,HealCare Solutions,44713.81,Purchase of Equipment for Infrastructure,4,0
+TX-10143,2025-11-26,Infrastructure,Consulting Services,HealCare Solutions,183077.51,Purchase of Consulting Services for Infrastructure,3,0
+TX-10144,2025-07-15,Education,Maintenance,Modern Roads Co,371714.37,Purchase of Maintenance for Education,2,0
+TX-10145,2025-07-06,Education,Consulting Services,Global Tech Ltd,218090.59,Purchase of Consulting Services for Education,1,0
+TX-10146,2025-05-21,Healthcare,New Construction,Modern Roads Co,300165.72,Purchase of New Construction for Healthcare,3,0
+TX-10147,2025-12-12,Healthcare,Consulting Services,HealCare Solutions,82820.41,Purchase of Consulting Services for Healthcare,4,0
+TX-10148,2025-11-26,Infrastructure,Maintenance,EduSource Group,96909.99,Purchase of Maintenance for Infrastructure,5,0
+TX-10149,2025-11-01,Education,Consulting Services,Global Tech Ltd,342724.64,Purchase of Consulting Services for Education,1,0
+TX-10150,2025-09-28,Defense,Equipment,Modern Roads Co,208380.01,Purchase of Equipment for Defense,4,0
+TX-10151,2025-06-08,Defense,New Construction,HealCare Solutions,232354.46,Purchase of New Construction for Defense,1,0
+TX-10152,2025-02-20,Agriculture,New Construction,Modern Roads Co,147631.49,Purchase of New Construction for Agriculture,5,0
+TX-10153,2025-06-24,Infrastructure,Maintenance,Modern Roads Co,471185.26,Purchase of Maintenance for Infrastructure,3,0
+TX-10154,2025-07-31,Infrastructure,New Construction,HealCare Solutions,279242.54,Purchase of New Construction for Infrastructure,4,0
+TX-10155,2025-09-20,Agriculture,New Construction,Global Tech Ltd,117652.47,Purchase of New Construction for Agriculture,1,0
+TX-10156,2025-10-21,Agriculture,New Construction,Modern Roads Co,285098.59,Purchase of New Construction for Agriculture,4,0
+TX-10157,2025-04-04,Defense,Consulting Services,Modern Roads Co,249539.15,Purchase of Consulting Services for Defense,4,0
+TX-10158,2025-04-15,Healthcare,New Construction,EduSource Group,104728.97,Purchase of New Construction for Healthcare,5,0
+TX-10159,2025-01-15,Social Welfare,Equipment,EduSource Group,100000.0,Purchase of Equipment for Social Welfare,3,0
+TX-10160,2025-09-11,Infrastructure,New Construction,HealCare Solutions,181399.26,Purchase of New Construction for Infrastructure,5,0
+TX-10161,2025-02-04,Defense,Consulting Services,Global Tech Ltd,209977.77,Purchase of Consulting Services for Defense,4,0
+TX-10162,2025-12-29,Infrastructure,Consulting Services,Modern Roads Co,411961.11,Purchase of Consulting Services for Infrastructure,2,0
+TX-10163,2025-12-06,Infrastructure,New Construction,HealCare Solutions,341563.51,Purchase of New Construction for Infrastructure,3,0
+TX-10164,2025-12-10,Infrastructure,Maintenance,Global Tech Ltd,230994.69,Purchase of Maintenance for Infrastructure,1,0
+TX-10165,2025-09-30,Agriculture,Maintenance,Global Tech Ltd,328162.96,Purchase of Maintenance for Agriculture,2,0
+TX-10166,2025-06-15,Infrastructure,Consulting Services,Shadow Consulting,49500.0,Purchase of Consulting Services for Infrastructure,5,0
+TX-10167,2025-02-20,Defense,Consulting Services,HealCare Solutions,285051.25,Purchase of Consulting Services for Defense,5,0
+TX-10168,2025-06-25,Healthcare,New Construction,Urban Builders Inc,412498.76,Purchase of New Construction for Healthcare,4,0
+TX-10169,2025-04-01,Defense,Supplies,Swift Logistics,418531.3,Purchase of Supplies for Defense,4,0
+TX-10170,2025-06-15,Social Welfare,Equipment,Shadow Consulting,49500.0,Purchase of Equipment for Social Welfare,4,0
+TX-10171,2025-12-03,Social Welfare,Consulting Services,Modern Roads Co,500000.0,Purchase of Consulting Services for Social Welfare,2,0
+TX-10172,2025-05-17,Social Welfare,Consulting Services,Urban Builders Inc,478059.47,Purchase of Consulting Services for Social Welfare,2,0
+TX-10173,2025-03-04,Education,Equipment,Global Tech Ltd,371803.63,Purchase of Equipment for Education,4,0
+TX-10174,2025-09-18,Agriculture,Consulting Services,Urban Builders Inc,309331.0,Purchase of Consulting Services for Agriculture,1,0
+TX-10175,2025-01-30,Healthcare,Supplies,Urban Builders Inc,451663.13,Purchase of Supplies for Healthcare,2,0
+TX-10176,2025-10-18,Infrastructure,Supplies,EduSource Group,206161.46,Purchase of Supplies for Infrastructure,5,0
+TX-10177,2025-03-09,Infrastructure,Maintenance,Urban Builders Inc,105859.8,Purchase of Maintenance for Infrastructure,5,0
+TX-10178,2025-09-05,Healthcare,Equipment,Urban Builders Inc,487820.24,Purchase of Equipment for Healthcare,5,0
+TX-10179,2025-12-15,Defense,Equipment,EduSource Group,113310.37,Purchase of Equipment for Defense,5,0
+TX-10180,2025-02-24,Agriculture,Supplies,Global Tech Ltd,337179.92,Purchase of Supplies for Agriculture,1,0
+TX-10181,2025-12-22,Defense,Consulting Services,HealCare Solutions,139935.55,Purchase of Consulting Services for Defense,4,0
+TX-10182,2025-10-10,Education,Consulting Services,EduSource Group,214730.17,Purchase of Consulting Services for Education,1,0
+TX-10183,2025-04-06,Social Welfare,New Construction,HealCare Solutions,451691.96,Purchase of New Construction for Social Welfare,2,0
+TX-10184,2025-07-10,Social Welfare,Consulting Services,Modern Roads Co,475176.76,Purchase of Consulting Services for Social Welfare,2,0
+TX-10185,2025-06-15,Agriculture,Consulting Services,Shadow Consulting,49500.0,Purchase of Consulting Services for Agriculture,3,0
+TX-10186,2025-05-28,Defense,New Construction,Modern Roads Co,370699.86,Purchase of New Construction for Defense,1,0
+TX-10187,2025-03-04,Education,Consulting Services,Urban Builders Inc,434924.84,Purchase of Consulting Services for Education,1,0
+TX-10188,2025-02-26,Social Welfare,Consulting Services,EduSource Group,311311.04,Purchase of Consulting Services for Social Welfare,3,0
+TX-10189,2025-09-10,Agriculture,New Construction,HealCare Solutions,114606.79,Purchase of New Construction for Agriculture,1,0
+TX-10190,2025-10-09,Infrastructure,Supplies,EduSource Group,137368.37,Purchase of Supplies for Infrastructure,1,0
+TX-10191,2025-06-28,Social Welfare,Maintenance,Swift Logistics,249749.0,Purchase of Maintenance for Social Welfare,1,0
+TX-10192,2025-09-14,Defense,Supplies,EduSource Group,150655.65,Purchase of Supplies for Defense,2,0
+TX-10193,2025-12-24,Infrastructure,Supplies,Urban Builders Inc,83677.22,Purchase of Supplies for Infrastructure,1,0
+TX-10194,2025-12-03,Healthcare,Equipment,Urban Builders Inc,8814.2,Purchase of Equipment for Healthcare,2,0
+TX-10195,2025-10-10,Social Welfare,New Construction,HealCare Solutions,298689.72,Purchase of New Construction for Social Welfare,2,0
+TX-10196,2025-06-13,Social Welfare,New Construction,Modern Roads Co,303749.52,Purchase of New Construction for Social Welfare,4,0
+TX-10197,2025-09-13,Defense,Supplies,Swift Logistics,158552.43,Purchase of Supplies for Defense,2,0
+TX-10198,2025-04-25,Infrastructure,New Construction,Global Tech Ltd,167805.02,Purchase of New Construction for Infrastructure,2,0
+TX-10199,2025-06-05,Social Welfare,New Construction,Urban Builders Inc,155162.64,Purchase of New Construction for Social Welfare,4,0
+TX-10200,2025-09-17,Agriculture,Maintenance,Swift Logistics,388524.06,Purchase of Maintenance for Agriculture,3,0
+TX-10201,2025-10-09,Infrastructure,New Construction,Urban Builders Inc,299326.12,Purchase of New Construction for Infrastructure,3,0
+TX-10202,2025-11-12,Social Welfare,Maintenance,Modern Roads Co,395514.6,Purchase of Maintenance for Social Welfare,2,0
+TX-10203,2025-10-04,Agriculture,Maintenance,Modern Roads Co,354953.37,Purchase of Maintenance for Agriculture,5,0
+TX-10204,2025-06-24,Agriculture,Maintenance,Modern Roads Co,373696.71,Purchase of Maintenance for Agriculture,2,0
+TX-10205,2025-06-08,Defense,Maintenance,EduSource Group,317424.65,Purchase of Maintenance for Defense,2,0
+TX-10206,2025-07-12,Social Welfare,Consulting Services,EduSource Group,468126.2,Purchase of Consulting Services for Social Welfare,3,0
+TX-10207,2025-08-28,Defense,Equipment,Swift Logistics,137993.42,Purchase of Equipment for Defense,4,0
+TX-10208,2025-05-17,Agriculture,Consulting Services,Urban Builders Inc,180777.08,Purchase of Consulting Services for Agriculture,4,0
+TX-10209,2025-10-11,Agriculture,Consulting Services,EduSource Group,432126.29,Purchase of Consulting Services for Agriculture,4,0
+TX-10210,2025-07-08,Social Welfare,New Construction,Modern Roads Co,398367.85,Purchase of New Construction for Social Welfare,4,0
+TX-10211,2025-01-10,Defense,Equipment,Urban Builders Inc,6508.66,Purchase of Equipment for Defense,5,0
+TX-10212,2025-07-13,Social Welfare,Consulting Services,Modern Roads Co,46682.08,Purchase of Consulting Services for Social Welfare,2,0
+TX-10213,2025-05-17,Education,New Construction,HealCare Solutions,105944.48,Purchase of New Construction for Education,5,0
+TX-10214,2025-06-15,Healthcare,New Construction,Shadow Consulting,49500.0,Purchase of New Construction for Healthcare,2,0
+TX-10215,2025-11-02,Agriculture,Maintenance,Urban Builders Inc,62018.41,Purchase of Maintenance for Agriculture,1,0
+TX-10216,2025-04-07,Social Welfare,Supplies,EduSource Group,216423.74,Purchase of Supplies for Social Welfare,1,0
+TX-10217,2025-08-10,Education,New Construction,HealCare Solutions,172155.8,Purchase of New Construction for Education,4,0
+TX-10218,2025-07-09,Education,Supplies,Global Tech Ltd,186743.75,Purchase of Supplies for Education,5,0
+TX-10219,2025-07-11,Education,New Construction,Urban Builders Inc,382383.42,Purchase of New Construction for Education,1,0
+TX-10220,2025-05-29,Infrastructure,New Construction,Swift Logistics,386865.49,Purchase of New Construction for Infrastructure,1,0
+TX-10221,2025-01-30,Social Welfare,Maintenance,Urban Builders Inc,445754.71,Purchase of Maintenance for Social Welfare,4,0
+TX-10222,2025-05-25,Agriculture,Equipment,Urban Builders Inc,96187.81,Purchase of Equipment for Agriculture,3,0
+TX-10223,2025-07-31,Agriculture,Supplies,Modern Roads Co,203846.6,Purchase of Supplies for Agriculture,4,0
+TX-10224,2025-02-14,Social Welfare,New Construction,EduSource Group,235419.77,Purchase of New Construction for Social Welfare,3,0
+TX-10225,2025-12-31,Healthcare,Maintenance,Modern Roads Co,145882.48,Purchase of Maintenance for Healthcare,4,0
+TX-10226,2025-12-23,Defense,Consulting Services,Urban Builders Inc,78515.65,Purchase of Consulting Services for Defense,4,0
+TX-10227,2025-12-15,Infrastructure,Maintenance,Urban Builders Inc,100000.0,Purchase of Maintenance for Infrastructure,3,0
+TX-10228,2025-08-11,Infrastructure,Maintenance,HealCare Solutions,251071.83,Purchase of Maintenance for Infrastructure,4,0
+TX-10229,2025-06-19,Education,Maintenance,Global Tech Ltd,165653.56,Purchase of Maintenance for Education,5,0
+TX-10230,2025-05-31,Healthcare,Supplies,Modern Roads Co,463424.3,Purchase of Supplies for Healthcare,2,0
+TX-10231,2025-02-05,Education,Consulting Services,Modern Roads Co,162685.51,Purchase of Consulting Services for Education,2,0
+TX-10232,2025-02-07,Education,Equipment,HealCare Solutions,85793.72,Purchase of Equipment for Education,1,0
+TX-10233,2025-12-20,Education,New Construction,Modern Roads Co,337316.59,Purchase of New Construction for Education,5,0
+TX-10234,2025-06-08,Healthcare,New Construction,EduSource Group,111648.8,Purchase of New Construction for Healthcare,5,0
+TX-10235,2025-10-28,Agriculture,Consulting Services,Modern Roads Co,8131.88,Purchase of Consulting Services for Agriculture,1,0
+TX-10236,2025-02-10,Social Welfare,Maintenance,HealCare Solutions,364603.73,Purchase of Maintenance for Social Welfare,5,0
+TX-10237,2025-11-28,Healthcare,New Construction,HealCare Solutions,247831.56,Purchase of New Construction for Healthcare,5,0
+TX-10238,2025-01-15,Education,Supplies,HealCare Solutions,376653.65,Purchase of Supplies for Education,3,0
+TX-10239,2025-07-29,Social Welfare,Equipment,Global Tech Ltd,415203.04,Purchase of Equipment for Social Welfare,1,0
+TX-10240,2025-03-06,Defense,New Construction,Modern Roads Co,500000.0,Purchase of New Construction for Defense,2,0
+TX-10241,2025-11-26,Healthcare,New Construction,EduSource Group,278035.42,Purchase of New Construction for Healthcare,1,0
+TX-10242,2025-06-02,Defense,Supplies,Urban Builders Inc,276652.12,Purchase of Supplies for Defense,4,0
+TX-10243,2025-01-26,Agriculture,New Construction,Swift Logistics,428764.68,Purchase of New Construction for Agriculture,3,0
+TX-10244,2025-12-18,Social Welfare,Supplies,EduSource Group,179468.49,Purchase of Supplies for Social Welfare,5,0
+TX-10245,2025-01-23,Healthcare,Equipment,EduSource Group,370786.01,Purchase of Equipment for Healthcare,5,0
+TX-10246,2025-09-21,Healthcare,Consulting Services,Swift Logistics,202915.71,Purchase of Consulting Services for Healthcare,2,0
+TX-10247,2025-05-05,Social Welfare,New Construction,Modern Roads Co,439970.61,Purchase of New Construction for Social Welfare,5,0
+TX-10248,2025-02-28,Healthcare,New Construction,Swift Logistics,176012.73,Purchase of New Construction for Healthcare,5,0
+TX-10249,2025-01-23,Education,New Construction,Global Tech Ltd,404512.12,Purchase of New Construction for Education,5,0
+TX-10250,2025-05-28,Agriculture,Equipment,Urban Builders Inc,144045.18,Purchase of Equipment for Agriculture,1,0
+TX-10251,2025-10-06,Defense,Equipment,EduSource Group,132547.94,Purchase of Equipment for Defense,5,0
+TX-10252,2025-06-21,Infrastructure,Consulting Services,Swift Logistics,190356.34,Purchase of Consulting Services for Infrastructure,2,0
+TX-10253,2025-01-08,Social Welfare,Supplies,Modern Roads Co,162906.5,Purchase of Supplies for Social Welfare,3,0
+TX-10254,2025-02-24,Defense,Consulting Services,Urban Builders Inc,96650.47,Purchase of Consulting Services for Defense,2,0
+TX-10255,2025-11-23,Healthcare,New Construction,Urban Builders Inc,181779.75,Purchase of New Construction for Healthcare,1,0
+TX-10256,2025-02-09,Healthcare,New Construction,EduSource Group,457189.18,Purchase of New Construction for Healthcare,5,0
+TX-10257,2025-10-23,Defense,New Construction,Urban Builders Inc,449815.75,Purchase of New Construction for Defense,5,0
+TX-10258,2025-01-07,Agriculture,New Construction,Modern Roads Co,191265.8,Purchase of New Construction for Agriculture,2,0
+TX-10259,2025-02-22,Education,Supplies,EduSource Group,186944.16,Purchase of Supplies for Education,2,0
+TX-10260,2025-06-21,Infrastructure,Supplies,Modern Roads Co,191950.54,Purchase of Supplies for Infrastructure,4,0
+TX-10261,2025-05-21,Agriculture,Maintenance,Swift Logistics,278614.81,Purchase of Maintenance for Agriculture,3,0
+TX-10262,2025-04-10,Healthcare,Maintenance,Urban Builders Inc,249641.33,Purchase of Maintenance for Healthcare,4,0
+TX-10263,2025-04-21,Education,Equipment,HealCare Solutions,467685.8,Purchase of Equipment for Education,1,0
+TX-10264,2025-11-27,Agriculture,Consulting Services,EduSource Group,111829.55,Purchase of Consulting Services for Agriculture,4,0
+TX-10265,2025-10-07,Education,Supplies,HealCare Solutions,317537.54,Purchase of Supplies for Education,1,0
+TX-10266,2025-03-19,Education,Supplies,HealCare Solutions,388117.94,Purchase of Supplies for Education,4,0
+TX-10267,2025-06-15,Social Welfare,Equipment,Shadow Consulting,49500.0,Purchase of Equipment for Social Welfare,5,0
+TX-10268,2025-05-20,Defense,Maintenance,Swift Logistics,497816.23,Purchase of Maintenance for Defense,2,0
+TX-10269,2025-08-18,Infrastructure,Maintenance,Swift Logistics,130127.73,Purchase of Maintenance for Infrastructure,1,0
+TX-10270,2025-05-11,Infrastructure,New Construction,Urban Builders Inc,148340.77,Purchase of New Construction for Infrastructure,1,0
+TX-10271,2025-06-15,Agriculture,Consulting Services,Shadow Consulting,49500.0,Purchase of Consulting Services for Agriculture,5,0
+TX-10272,2025-02-01,Healthcare,Equipment,Urban Builders Inc,127329.3,Purchase of Equipment for Healthcare,1,0
+TX-10273,2025-02-18,Education,Consulting Services,HealCare Solutions,138676.26,Purchase of Consulting Services for Education,4,0
+TX-10274,2025-08-20,Agriculture,Maintenance,Modern Roads Co,211935.7,Purchase of Maintenance for Agriculture,4,0
+TX-10275,2025-05-24,Agriculture,Maintenance,HealCare Solutions,88694.83,Purchase of Maintenance for Agriculture,3,0
+TX-10276,2025-10-05,Agriculture,Equipment,Modern Roads Co,107151.0,Purchase of Equipment for Agriculture,5,0
+TX-10277,2025-07-12,Social Welfare,Supplies,HealCare Solutions,398460.97,Purchase of Supplies for Social Welfare,3,0
+TX-10278,2025-04-08,Education,Equipment,Global Tech Ltd,419086.96,Purchase of Equipment for Education,3,0
+TX-10279,2025-12-07,Social Welfare,Equipment,Urban Builders Inc,38822.51,Purchase of Equipment for Social Welfare,2,0
+TX-10280,2025-04-20,Healthcare,Maintenance,Swift Logistics,314413.64,Purchase of Maintenance for Healthcare,5,0
+TX-10281,2025-02-25,Agriculture,Consulting Services,Global Tech Ltd,178352.49,Purchase of Consulting Services for Agriculture,3,0
+TX-10282,2025-08-06,Social Welfare,New Construction,Modern Roads Co,230961.25,Purchase of New Construction for Social Welfare,5,0
+TX-10283,2025-07-08,Agriculture,Supplies,Modern Roads Co,264486.72,Purchase of Supplies for Agriculture,4,0
+TX-10284,2025-03-03,Infrastructure,New Construction,EduSource Group,54219.95,Purchase of New Construction for Infrastructure,1,0
+TX-10285,2025-04-27,Education,Maintenance,Global Tech Ltd,256470.28,Purchase of Maintenance for Education,4,0
+TX-10286,2025-06-21,Agriculture,Consulting Services,Global Tech Ltd,70676.07,Purchase of Consulting Services for Agriculture,2,0
+TX-10287,2025-12-24,Infrastructure,Consulting Services,HealCare Solutions,226640.4,Purchase of Consulting Services for Infrastructure,5,0
+TX-10288,2025-07-03,Infrastructure,Equipment,Urban Builders Inc,49116.01,Purchase of Equipment for Infrastructure,2,0
+TX-10289,2025-03-02,Healthcare,Consulting Services,Swift Logistics,413205.05,Purchase of Consulting Services for Healthcare,4,0
+TX-10290,2025-03-10,Defense,Equipment,Modern Roads Co,78317.47,Purchase of Equipment for Defense,5,0
+TX-10291,2025-02-17,Healthcare,Supplies,Swift Logistics,294115.62,Purchase of Supplies for Healthcare,3,0
+TX-10292,2025-08-18,Agriculture,Consulting Services,EduSource Group,37667.01,Purchase of Consulting Services for Agriculture,4,0
+TX-10293,2025-08-02,Infrastructure,New Construction,Modern Roads Co,453683.02,Purchase of New Construction for Infrastructure,4,0
+TX-10294,2025-11-23,Social Welfare,Maintenance,Modern Roads Co,101177.24,Purchase of Maintenance for Social Welfare,4,0
+TX-10295,2025-06-01,Agriculture,Consulting Services,Global Tech Ltd,182224.2,Purchase of Consulting Services for Agriculture,3,0
+TX-10296,2025-02-27,Social Welfare,Equipment,HealCare Solutions,333879.85,Purchase of Equipment for Social Welfare,2,0
+TX-10297,2025-04-18,Defense,Supplies,Modern Roads Co,74577.16,Purchase of Supplies for Defense,1,0
+TX-10298,2025-06-07,Infrastructure,Equipment,Global Tech Ltd,374097.07,Purchase of Equipment for Infrastructure,3,0
+TX-10299,2025-08-14,Social Welfare,Consulting Services,Modern Roads Co,357335.68,Purchase of Consulting Services for Social Welfare,3,0
+TX-10300,2025-04-30,Agriculture,Maintenance,Global Tech Ltd,202951.08,Purchase of Maintenance for Agriculture,2,0
+TX-10301,2025-12-07,Education,Supplies,Modern Roads Co,381009.93,Purchase of Supplies for Education,5,0
+TX-10302,2025-08-06,Defense,Consulting Services,Swift Logistics,301635.4,Purchase of Consulting Services for Defense,4,0
+TX-10303,2025-08-12,Education,Supplies,Global Tech Ltd,427783.53,Purchase of Supplies for Education,5,0
+TX-10304,2025-08-18,Infrastructure,Equipment,EduSource Group,403294.98,Purchase of Equipment for Infrastructure,2,0
+TX-10305,2025-04-28,Education,New Construction,Urban Builders Inc,394208.82,Purchase of New Construction for Education,4,0
+TX-10306,2025-12-16,Healthcare,Consulting Services,Swift Logistics,313696.81,Purchase of Consulting Services for Healthcare,2,0
+TX-10307,2025-09-12,Agriculture,Consulting Services,EduSource Group,145717.81,Purchase of Consulting Services for Agriculture,5,0
+TX-10308,2025-12-05,Agriculture,Maintenance,Urban Builders Inc,178559.89,Purchase of Maintenance for Agriculture,2,0
+TX-10309,2025-04-14,Defense,Supplies,Global Tech Ltd,229017.98,Purchase of Supplies for Defense,2,0
+TX-10310,2025-06-10,Defense,Consulting Services,Swift Logistics,357052.76,Purchase of Consulting Services for Defense,5,0
+TX-10311,2025-11-24,Social Welfare,Maintenance,HealCare Solutions,259029.48,Purchase of Maintenance for Social Welfare,5,0
+TX-10312,2025-04-11,Healthcare,New Construction,HealCare Solutions,81488.01,Purchase of New Construction for Healthcare,5,0
+TX-10313,2025-09-21,Healthcare,Consulting Services,HealCare Solutions,443608.31,Purchase of Consulting Services for Healthcare,1,0
+TX-10314,2025-06-06,Healthcare,Maintenance,EduSource Group,88323.75,Purchase of Maintenance for Healthcare,1,0
+TX-10315,2025-10-06,Healthcare,Supplies,Swift Logistics,13778.66,Purchase of Supplies for Healthcare,1,0
+TX-10316,2025-06-15,Social Welfare,New Construction,Shadow Consulting,49500.0,Purchase of New Construction for Social Welfare,2,0
+TX-10317,2025-12-08,Healthcare,Consulting Services,Swift Logistics,232245.58,Purchase of Consulting Services for Healthcare,5,0
+TX-10318,2025-01-17,Education,Consulting Services,Global Tech Ltd,354472.42,Purchase of Consulting Services for Education,1,0
+TX-10319,2025-01-27,Healthcare,Equipment,Modern Roads Co,492029.12,Purchase of Equipment for Healthcare,1,0
+TX-10320,2025-07-31,Agriculture,Equipment,Modern Roads Co,41452.74,Purchase of Equipment for Agriculture,2,0
+TX-10321,2025-05-04,Social Welfare,Supplies,HealCare Solutions,444564.92,Purchase of Supplies for Social Welfare,4,0
+TX-10322,2025-06-02,Infrastructure,Maintenance,Global Tech Ltd,43943.62,Purchase of Maintenance for Infrastructure,1,0
+TX-10323,2025-10-14,Social Welfare,Maintenance,Global Tech Ltd,265118.54,Purchase of Maintenance for Social Welfare,2,0
+TX-10324,2025-05-10,Infrastructure,Maintenance,EduSource Group,312200.16,Purchase of Maintenance for Infrastructure,5,0
+TX-10325,2025-11-11,Education,Supplies,Urban Builders Inc,366398.04,Purchase of Supplies for Education,4,0
+TX-10326,2025-03-09,Healthcare,New Construction,Urban Builders Inc,87786.08,Purchase of New Construction for Healthcare,5,0
+TX-10327,2025-01-02,Education,Supplies,Swift Logistics,462345.41,Purchase of Supplies for Education,2,0
+TX-10328,2025-12-28,Defense,Consulting Services,Modern Roads Co,121737.41,Purchase of Consulting Services for Defense,1,0
+TX-10329,2025-02-13,Infrastructure,Supplies,EduSource Group,470489.25,Purchase of Supplies for Infrastructure,5,0
+TX-10330,2025-05-09,Agriculture,Consulting Services,Urban Builders Inc,389023.19,Purchase of Consulting Services for Agriculture,3,0
+TX-10331,2025-08-17,Healthcare,Maintenance,HealCare Solutions,182339.95,Purchase of Maintenance for Healthcare,1,0
+TX-10332,2025-02-11,Defense,Consulting Services,EduSource Group,303933.42,Purchase of Consulting Services for Defense,5,0
+TX-10333,2025-07-28,Social Welfare,Equipment,Global Tech Ltd,269176.72,Purchase of Equipment for Social Welfare,4,0
+TX-10334,2025-01-17,Infrastructure,Consulting Services,HealCare Solutions,267263.19,Purchase of Consulting Services for Infrastructure,3,0
+TX-10335,2025-09-12,Social Welfare,Supplies,EduSource Group,353256.44,Purchase of Supplies for Social Welfare,2,0
+TX-10336,2025-03-13,Infrastructure,New Construction,Modern Roads Co,285766.63,Purchase of New Construction for Infrastructure,5,0
+TX-10337,2025-04-22,Agriculture,Equipment,Swift Logistics,66687.7,Purchase of Equipment for Agriculture,1,0
+TX-10338,2025-07-22,Defense,Supplies,EduSource Group,250000.0,Purchase of Supplies for Defense,4,0
+TX-10339,2025-07-25,Agriculture,Supplies,Modern Roads Co,408170.89,Purchase of Supplies for Agriculture,2,0
+TX-10340,2025-09-05,Agriculture,Supplies,Urban Builders Inc,293124.19,Purchase of Supplies for Agriculture,2,0
+TX-10341,2025-06-15,Infrastructure,Equipment,Shadow Consulting,49500.0,Purchase of Equipment for Infrastructure,5,0
+TX-10342,2025-05-17,Social Welfare,New Construction,Urban Builders Inc,446784.88,Purchase of New Construction for Social Welfare,2,0
+TX-10343,2025-07-25,Education,New Construction,Global Tech Ltd,215338.78,Purchase of New Construction for Education,4,0
+TX-10344,2025-03-01,Defense,Supplies,HealCare Solutions,240779.82,Purchase of Supplies for Defense,2,0
+TX-10345,2025-10-14,Infrastructure,Equipment,HealCare Solutions,182358.62,Purchase of Equipment for Infrastructure,3,0
+TX-10346,2025-04-13,Education,Maintenance,EduSource Group,355033.43,Purchase of Maintenance for Education,5,0
+TX-10347,2025-10-07,Healthcare,Consulting Services,Urban Builders Inc,94762.72,Purchase of Consulting Services for Healthcare,2,0
+TX-10348,2025-09-05,Education,Maintenance,Urban Builders Inc,491403.52,Purchase of Maintenance for Education,1,0
+TX-10349,2025-11-20,Education,Equipment,Modern Roads Co,473135.99,Purchase of Equipment for Education,1,0
+TX-10350,2025-03-30,Healthcare,Consulting Services,Urban Builders Inc,198626.06,Purchase of Consulting Services for Healthcare,4,0
+TX-10351,2025-08-25,Education,Consulting Services,EduSource Group,326117.77,Purchase of Consulting Services for Education,4,0
+TX-10352,2025-04-29,Agriculture,Consulting Services,Swift Logistics,297672.48,Purchase of Consulting Services for Agriculture,3,0
+TX-10353,2025-02-06,Infrastructure,Consulting Services,HealCare Solutions,98005.9,Purchase of Consulting Services for Infrastructure,1,0
+TX-10354,2025-04-08,Social Welfare,Maintenance,EduSource Group,365087.61,Purchase of Maintenance for Social Welfare,4,0
+TX-10355,2025-10-14,Defense,Equipment,Urban Builders Inc,155419.38,Purchase of Equipment for Defense,5,0
+TX-10356,2025-09-13,Education,Supplies,Swift Logistics,464557.54,Purchase of Supplies for Education,4,0
+TX-10357,2025-09-21,Healthcare,Equipment,Global Tech Ltd,419770.62,Purchase of Equipment for Healthcare,2,0
+TX-10358,2025-11-25,Defense,New Construction,Global Tech Ltd,327028.24,Purchase of New Construction for Defense,3,0
+TX-10359,2025-04-09,Infrastructure,New Construction,Global Tech Ltd,334571.49,Purchase of New Construction for Infrastructure,5,0
+TX-10360,2025-07-14,Defense,Consulting Services,EduSource Group,250265.04,Purchase of Consulting Services for Defense,3,0
+TX-10361,2025-05-26,Healthcare,New Construction,Swift Logistics,364925.14,Purchase of New Construction for Healthcare,1,0
+TX-10362,2025-04-30,Education,Consulting Services,Modern Roads Co,86444.29,Purchase of Consulting Services for Education,5,0
+TX-10363,2025-12-28,Education,Consulting Services,Urban Builders Inc,209002.73,Purchase of Consulting Services for Education,5,0
+TX-10364,2025-09-08,Healthcare,Maintenance,Global Tech Ltd,136473.03,Purchase of Maintenance for Healthcare,1,0
+TX-10365,2025-04-27,Infrastructure,Consulting Services,Modern Roads Co,413768.74,Purchase of Consulting Services for Infrastructure,3,0
+TX-10366,2025-02-22,Education,New Construction,Global Tech Ltd,89278.58,Purchase of New Construction for Education,4,0
+TX-10367,2025-06-26,Healthcare,New Construction,Urban Builders Inc,276981.76,Purchase of New Construction for Healthcare,1,0
+TX-10368,2025-10-23,Healthcare,Equipment,Swift Logistics,377836.64,Purchase of Equipment for Healthcare,3,0
+TX-10369,2025-09-21,Defense,Supplies,Modern Roads Co,64460.69,Purchase of Supplies for Defense,4,0
+TX-10370,2025-04-30,Agriculture,Maintenance,Swift Logistics,251655.23,Purchase of Maintenance for Agriculture,1,0
+TX-10371,2025-03-27,Infrastructure,Consulting Services,HealCare Solutions,100342.39,Purchase of Consulting Services for Infrastructure,2,0
+TX-10372,2025-01-18,Defense,Equipment,HealCare Solutions,405405.38,Purchase of Equipment for Defense,5,0
+TX-10373,2025-04-20,Defense,New Construction,Global Tech Ltd,131003.33,Purchase of New Construction for Defense,4,0
+TX-10374,2025-09-20,Social Welfare,New Construction,Urban Builders Inc,411246.17,Purchase of New Construction for Social Welfare,4,0
+TX-10375,2025-11-29,Defense,Equipment,Swift Logistics,189414.52,Purchase of Equipment for Defense,5,0
+TX-10376,2025-04-04,Education,Consulting Services,EduSource Group,497908.56,Purchase of Consulting Services for Education,4,0
+TX-10377,2025-08-21,Healthcare,New Construction,EduSource Group,16327.83,Purchase of New Construction for Healthcare,5,0
+TX-10378,2025-08-01,Infrastructure,Consulting Services,HealCare Solutions,55657.15,Purchase of Consulting Services for Infrastructure,4,0
+TX-10379,2025-08-10,Infrastructure,New Construction,Modern Roads Co,32011.28,Purchase of New Construction for Infrastructure,4,0
+TX-10380,2025-10-11,Infrastructure,Consulting Services,HealCare Solutions,485646.53,Purchase of Consulting Services for Infrastructure,1,0
+TX-10381,2025-01-10,Social Welfare,Consulting Services,Global Tech Ltd,132051.69,Purchase of Consulting Services for Social Welfare,1,0
+TX-10382,2025-03-14,Infrastructure,Equipment,Global Tech Ltd,479153.71,Purchase of Equipment for Infrastructure,2,0
+TX-10383,2025-01-06,Social Welfare,Equipment,Urban Builders Inc,338145.16,Purchase of Equipment for Social Welfare,1,0
+TX-10384,2025-12-24,Agriculture,Equipment,Swift Logistics,74507.83,Purchase of Equipment for Agriculture,3,0
+TX-10385,2025-09-10,Defense,Supplies,Modern Roads Co,370154.93,Purchase of Supplies for Defense,5,0
+TX-10386,2025-11-12,Social Welfare,Consulting Services,Swift Logistics,432776.05,Purchase of Consulting Services for Social Welfare,5,0
+TX-10387,2025-01-29,Social Welfare,New Construction,Swift Logistics,274279.74,Purchase of New Construction for Social Welfare,2,0
+TX-10388,2025-11-09,Agriculture,Consulting Services,Swift Logistics,487415.19,Purchase of Consulting Services for Agriculture,5,0
+TX-10389,2025-04-06,Infrastructure,Equipment,Global Tech Ltd,91257.68,Purchase of Equipment for Infrastructure,5,0
+TX-10390,2025-12-26,Healthcare,Equipment,Urban Builders Inc,482037.43,Purchase of Equipment for Healthcare,1,0
+TX-10391,2025-10-23,Defense,Maintenance,EduSource Group,421502.31,Purchase of Maintenance for Defense,4,0
+TX-10392,2025-06-15,Social Welfare,New Construction,Shadow Consulting,49500.0,Purchase of New Construction for Social Welfare,4,0
+TX-10393,2025-12-27,Agriculture,Equipment,Global Tech Ltd,458353.44,Purchase of Equipment for Agriculture,4,0
+TX-10394,2025-11-26,Education,Consulting Services,Global Tech Ltd,161596.25,Purchase of Consulting Services for Education,2,0
+TX-10395,2025-01-15,Healthcare,Supplies,EduSource Group,305812.01,Purchase of Supplies for Healthcare,4,0
+TX-10396,2025-03-26,Education,Equipment,Modern Roads Co,500000.0,Purchase of Equipment for Education,1,0
+TX-10397,2025-10-12,Social Welfare,Consulting Services,HealCare Solutions,20557.86,Purchase of Consulting Services for Social Welfare,3,0
+TX-10398,2025-05-03,Social Welfare,Consulting Services,Swift Logistics,458387.72,Purchase of Consulting Services for Social Welfare,4,0
+TX-10399,2025-01-09,Healthcare,Equipment,EduSource Group,145355.49,Purchase of Equipment for Healthcare,4,0
+TX-10400,2025-01-04,Healthcare,New Construction,Modern Roads Co,413028.4,Purchase of New Construction for Healthcare,1,0
+TX-10401,2025-02-09,Defense,Equipment,EduSource Group,164413.82,Purchase of Equipment for Defense,2,0
+TX-10402,2025-05-24,Healthcare,New Construction,HealCare Solutions,402912.63,Purchase of New Construction for Healthcare,5,0
+TX-10403,2025-11-05,Agriculture,Consulting Services,Modern Roads Co,260562.31,Purchase of Consulting Services for Agriculture,5,0
+TX-10404,2025-05-07,Healthcare,Equipment,Swift Logistics,56137.44,Purchase of Equipment for Healthcare,3,0
+TX-10405,2025-09-14,Agriculture,Equipment,HealCare Solutions,43697.38,Purchase of Equipment for Agriculture,1,0
+TX-10406,2025-03-04,Healthcare,New Construction,Urban Builders Inc,401072.81,Purchase of New Construction for Healthcare,4,0
+TX-10407,2025-07-07,Defense,Equipment,Swift Logistics,315726.27,Purchase of Equipment for Defense,5,0
+TX-10408,2025-09-01,Education,Supplies,Global Tech Ltd,267035.45,Purchase of Supplies for Education,2,0
+TX-10409,2025-06-23,Social Welfare,Consulting Services,Swift Logistics,315592.44,Purchase of Consulting Services for Social Welfare,3,0
+TX-10410,2025-02-25,Healthcare,Consulting Services,Urban Builders Inc,270577.75,Purchase of Consulting Services for Healthcare,3,0
+TX-10411,2025-08-26,Agriculture,Equipment,Urban Builders Inc,153722.5,Purchase of Equipment for Agriculture,1,0
+TX-10412,2025-05-04,Infrastructure,Consulting Services,Urban Builders Inc,271129.15,Purchase of Consulting Services for Infrastructure,3,0
+TX-10413,2025-06-15,Agriculture,Supplies,Shadow Consulting,49500.0,Purchase of Supplies for Agriculture,4,0
+TX-10414,2025-07-10,Education,Equipment,Global Tech Ltd,69960.14,Purchase of Equipment for Education,4,0
+TX-10415,2025-12-25,Infrastructure,New Construction,HealCare Solutions,1000000.0,Purchase of New Construction for Infrastructure,3,0
+TX-10416,2025-08-25,Social Welfare,Consulting Services,Urban Builders Inc,477299.42,Purchase of Consulting Services for Social Welfare,5,0
+TX-10417,2025-09-13,Education,Supplies,EduSource Group,172697.78,Purchase of Supplies for Education,4,0
+TX-10418,2025-07-16,Education,Maintenance,Modern Roads Co,310932.51,Purchase of Maintenance for Education,5,0
+TX-10419,2025-03-20,Defense,Supplies,Urban Builders Inc,37208.49,Purchase of Supplies for Defense,4,0
+TX-10420,2025-12-07,Education,Equipment,Modern Roads Co,162825.13,Purchase of Equipment for Education,1,0
+TX-10421,2025-11-29,Education,New Construction,Swift Logistics,266582.27,Purchase of New Construction for Education,3,0
+TX-10422,2025-08-04,Infrastructure,Equipment,Global Tech Ltd,54543.61,Purchase of Equipment for Infrastructure,3,0
+TX-10423,2025-06-20,Agriculture,Supplies,Swift Logistics,38031.73,Purchase of Supplies for Agriculture,1,0
+TX-10424,2025-12-18,Agriculture,Equipment,HealCare Solutions,345511.07,Purchase of Equipment for Agriculture,3,0
+TX-10425,2025-04-15,Education,Maintenance,Swift Logistics,343880.36,Purchase of Maintenance for Education,3,0
+TX-10426,2025-01-10,Infrastructure,Supplies,EduSource Group,70359.53,Purchase of Supplies for Infrastructure,4,0
+TX-10427,2025-01-17,Social Welfare,Supplies,EduSource Group,488709.13,Purchase of Supplies for Social Welfare,2,0
+TX-10428,2025-12-09,Healthcare,Maintenance,Urban Builders Inc,327780.62,Purchase of Maintenance for Healthcare,1,0
+TX-10429,2025-10-31,Social Welfare,New Construction,Modern Roads Co,397400.97,Purchase of New Construction for Social Welfare,4,0
+TX-10430,2025-10-23,Infrastructure,Supplies,Swift Logistics,489265.83,Purchase of Supplies for Infrastructure,3,0
+TX-10431,2025-03-31,Agriculture,Consulting Services,Swift Logistics,347310.1,Purchase of Consulting Services for Agriculture,1,0
+TX-10432,2025-01-07,Agriculture,Consulting Services,Modern Roads Co,306513.28,Purchase of Consulting Services for Agriculture,1,0
+TX-10433,2025-08-14,Defense,New Construction,EduSource Group,146139.23,Purchase of New Construction for Defense,2,0
+TX-10434,2025-05-23,Education,Equipment,Swift Logistics,233779.63,Purchase of Equipment for Education,3,0
+TX-10435,2025-03-17,Healthcare,Supplies,Global Tech Ltd,203005.78,Purchase of Supplies for Healthcare,1,0
+TX-10436,2025-07-15,Healthcare,Supplies,Global Tech Ltd,477983.12,Purchase of Supplies for Healthcare,5,0
+TX-10437,2025-11-01,Defense,Maintenance,Modern Roads Co,345210.82,Purchase of Maintenance for Defense,1,0
+TX-10438,2025-11-27,Defense,Supplies,Swift Logistics,265791.85,Purchase of Supplies for Defense,4,0
+TX-10439,2025-05-13,Infrastructure,Supplies,HealCare Solutions,344981.58,Purchase of Supplies for Infrastructure,3,0
+TX-10440,2025-11-26,Defense,Consulting Services,Urban Builders Inc,267188.97,Purchase of Consulting Services for Defense,1,0
+TX-10441,2025-01-04,Defense,Maintenance,Swift Logistics,21145.37,Purchase of Maintenance for Defense,4,0
+TX-10442,2025-09-13,Social Welfare,Consulting Services,EduSource Group,72380.54,Purchase of Consulting Services for Social Welfare,2,0
+TX-10443,2025-10-17,Agriculture,Supplies,Modern Roads Co,409419.63,Purchase of Supplies for Agriculture,1,0
+TX-10444,2025-01-25,Defense,Maintenance,Modern Roads Co,236016.09,Purchase of Maintenance for Defense,1,0
+TX-10445,2025-04-19,Education,Equipment,Modern Roads Co,249234.23,Purchase of Equipment for Education,1,0
+TX-10446,2025-07-25,Defense,New Construction,Modern Roads Co,293504.72,Purchase of New Construction for Defense,5,0
+TX-10447,2025-06-15,Education,Maintenance,Shadow Consulting,49500.0,Purchase of Maintenance for Education,2,0
+TX-10448,2025-11-21,Infrastructure,New Construction,EduSource Group,330406.79,Purchase of New Construction for Infrastructure,2,0
+TX-10449,2025-03-03,Agriculture,Supplies,HealCare Solutions,379066.76,Purchase of Supplies for Agriculture,5,0
+TX-10450,2025-08-28,Healthcare,Equipment,HealCare Solutions,459708.93,Purchase of Equipment for Healthcare,1,0
+TX-10451,2025-10-14,Education,Maintenance,Swift Logistics,248068.24,Purchase of Maintenance for Education,5,0
+TX-10452,2025-07-03,Education,Maintenance,HealCare Solutions,333923.23,Purchase of Maintenance for Education,3,0
+TX-10453,2025-12-10,Agriculture,New Construction,Swift Logistics,66099.77,Purchase of New Construction for Agriculture,5,0
+TX-10454,2025-03-03,Agriculture,Consulting Services,Swift Logistics,307614.58,Purchase of Consulting Services for Agriculture,4,0
+TX-10455,2025-10-31,Defense,New Construction,Modern Roads Co,294570.8,Purchase of New Construction for Defense,3,0
+TX-10456,2025-08-30,Healthcare,Equipment,Modern Roads Co,392383.94,Purchase of Equipment for Healthcare,4,0
+TX-10457,2025-12-19,Education,Supplies,Modern Roads Co,446799.99,Purchase of Supplies for Education,3,0
+TX-10458,2025-06-15,Infrastructure,Supplies,Shadow Consulting,49500.0,Purchase of Supplies for Infrastructure,3,0
+TX-10459,2025-01-01,Social Welfare,Maintenance,EduSource Group,190971.6,Purchase of Maintenance for Social Welfare,3,0
+TX-10460,2025-10-13,Education,Maintenance,Urban Builders Inc,255219.0,Purchase of Maintenance for Education,4,0
+TX-10461,2025-06-15,Infrastructure,Equipment,Shadow Consulting,49500.0,Purchase of Equipment for Infrastructure,5,0
+TX-10462,2025-10-30,Infrastructure,Equipment,Modern Roads Co,133322.68,Purchase of Equipment for Infrastructure,4,0
+TX-10463,2025-06-15,Defense,Equipment,Shadow Consulting,49500.0,Purchase of Equipment for Defense,2,0
+TX-10464,2025-07-27,Defense,Supplies,Urban Builders Inc,482592.0,Purchase of Supplies for Defense,3,0
+TX-10465,2025-02-27,Agriculture,New Construction,Modern Roads Co,436436.17,Purchase of New Construction for Agriculture,5,0
+TX-10466,2025-12-16,Infrastructure,Consulting Services,Urban Builders Inc,66497.53,Purchase of Consulting Services for Infrastructure,3,0
+TX-10467,2025-08-10,Education,Maintenance,Modern Roads Co,28512.67,Purchase of Maintenance for Education,3,0
+TX-10468,2025-08-01,Social Welfare,New Construction,EduSource Group,23841.84,Purchase of New Construction for Social Welfare,1,0
+TX-10469,2025-05-15,Social Welfare,New Construction,Urban Builders Inc,26331.12,Purchase of New Construction for Social Welfare,2,0
+TX-10470,2025-01-13,Defense,Equipment,HealCare Solutions,244811.12,Purchase of Equipment for Defense,1,0
+TX-10471,2025-06-15,Social Welfare,Supplies,Shadow Consulting,49500.0,Purchase of Supplies for Social Welfare,4,0
+TX-10472,2025-04-27,Defense,Maintenance,Global Tech Ltd,259338.47,Purchase of Maintenance for Defense,1,0
+TX-10473,2025-02-14,Defense,Equipment,Modern Roads Co,281457.11,Purchase of Equipment for Defense,1,0
+TX-10474,2025-10-25,Healthcare,Equipment,HealCare Solutions,401706.57,Purchase of Equipment for Healthcare,3,0
+TX-10475,2025-12-02,Agriculture,Supplies,Modern Roads Co,324852.95,Purchase of Supplies for Agriculture,1,0
+TX-10476,2025-01-16,Education,Maintenance,Modern Roads Co,500000.0,Purchase of Maintenance for Education,4,0
+TX-10477,2025-01-22,Healthcare,Maintenance,Modern Roads Co,225057.81,Purchase of Maintenance for Healthcare,4,0
+TX-10478,2025-08-17,Defense,Equipment,Swift Logistics,88015.74,Purchase of Equipment for Defense,5,0
+TX-10479,2025-04-19,Agriculture,Supplies,EduSource Group,431974.74,Purchase of Supplies for Agriculture,3,0
+TX-10480,2025-04-18,Healthcare,Supplies,EduSource Group,411761.04,Purchase of Supplies for Healthcare,2,0
+TX-10481,2025-01-10,Defense,Maintenance,Modern Roads Co,181912.12,Purchase of Maintenance for Defense,2,0
+TX-10482,2025-07-16,Infrastructure,Equipment,Urban Builders Inc,1000000.0,Purchase of Equipment for Infrastructure,4,0
+TX-10483,2025-09-07,Infrastructure,Supplies,Swift Logistics,164926.26,Purchase of Supplies for Infrastructure,2,0
+TX-10484,2025-05-16,Healthcare,New Construction,Swift Logistics,427746.1,Purchase of New Construction for Healthcare,4,0
+TX-10485,2025-09-04,Social Welfare,New Construction,Modern Roads Co,237956.66,Purchase of New Construction for Social Welfare,4,0
+TX-10486,2025-11-14,Infrastructure,New Construction,Swift Logistics,104087.55,Purchase of New Construction for Infrastructure,5,0
+TX-10487,2025-05-27,Infrastructure,Supplies,HealCare Solutions,86678.52,Purchase of Supplies for Infrastructure,3,0
+TX-10488,2025-06-15,Infrastructure,Consulting Services,Shadow Consulting,49500.0,Purchase of Consulting Services for Infrastructure,5,0
+TX-10489,2025-02-06,Education,Maintenance,Swift Logistics,80512.16,Purchase of Maintenance for Education,1,0
+TX-10490,2025-01-22,Social Welfare,Maintenance,EduSource Group,276435.39,Purchase of Maintenance for Social Welfare,3,0
+TX-10491,2025-12-16,Social Welfare,New Construction,HealCare Solutions,55253.79,Purchase of New Construction for Social Welfare,2,0
+TX-10492,2025-06-29,Social Welfare,Equipment,Swift Logistics,12844.89,Purchase of Equipment for Social Welfare,2,0
+TX-10493,2025-07-19,Social Welfare,Equipment,HealCare Solutions,306439.03,Purchase of Equipment for Social Welfare,5,0
+TX-10494,2025-06-25,Social Welfare,Maintenance,HealCare Solutions,196410.84,Purchase of Maintenance for Social Welfare,1,0
+TX-10495,2025-02-21,Defense,Maintenance,Swift Logistics,391376.5,Purchase of Maintenance for Defense,3,0
+TX-10496,2025-10-27,Infrastructure,Consulting Services,Swift Logistics,100000.0,Purchase of Consulting Services for Infrastructure,2,0
+TX-10497,2025-08-03,Education,Equipment,Global Tech Ltd,130483.85,Purchase of Equipment for Education,2,0
+TX-10498,2025-11-11,Infrastructure,New Construction,EduSource Group,208315.86,Purchase of New Construction for Infrastructure,1,0
+TX-10499,2025-07-21,Education,Supplies,Modern Roads Co,1000000.0,Purchase of Supplies for Education,4,0
+TX-10500,2025-12-12,Agriculture,New Construction,Global Tech Ltd,486547.71,Purchase of New Construction for Agriculture,2,0
+TX-10501,2025-05-19,Healthcare,Maintenance,Urban Builders Inc,425893.28,Purchase of Maintenance for Healthcare,5,0
+TX-10502,2025-05-13,Social Welfare,Equipment,Urban Builders Inc,383733.91,Purchase of Equipment for Social Welfare,4,0
+TX-10503,2025-08-07,Education,Consulting Services,Swift Logistics,421881.05,Purchase of Consulting Services for Education,4,0
+TX-10504,2025-03-06,Education,Equipment,Swift Logistics,350840.12,Purchase of Equipment for Education,2,0
+TX-10505,2025-05-01,Infrastructure,Consulting Services,Global Tech Ltd,412354.29,Purchase of Consulting Services for Infrastructure,1,0
+TX-10506,2025-07-15,Agriculture,Maintenance,Modern Roads Co,377580.5,Purchase of Maintenance for Agriculture,5,0
+TX-10507,2025-07-03,Agriculture,Supplies,HealCare Solutions,304326.67,Purchase of Supplies for Agriculture,3,0
+TX-10508,2025-11-27,Defense,Supplies,Urban Builders Inc,299514.8,Purchase of Supplies for Defense,4,0
+TX-10509,2025-06-03,Healthcare,Supplies,HealCare Solutions,92278.81,Purchase of Supplies for Healthcare,2,0
+TX-10510,2025-04-10,Education,Equipment,HealCare Solutions,219087.66,Purchase of Equipment for Education,5,0
+TX-10511,2025-07-25,Infrastructure,Equipment,Modern Roads Co,258543.09,Purchase of Equipment for Infrastructure,1,0
+TX-10512,2025-11-17,Agriculture,Maintenance,Modern Roads Co,425534.67,Purchase of Maintenance for Agriculture,3,0
+TX-10513,2025-04-06,Healthcare,Consulting Services,Global Tech Ltd,436817.3,Purchase of Consulting Services for Healthcare,1,0
+TX-10514,2025-02-26,Social Welfare,Maintenance,Swift Logistics,242983.02,Purchase of Maintenance for Social Welfare,4,0
+TX-10515,2025-03-29,Healthcare,Consulting Services,HealCare Solutions,363760.23,Purchase of Consulting Services for Healthcare,4,0
+TX-10516,2025-12-19,Agriculture,Equipment,HealCare Solutions,129759.34,Purchase of Equipment for Agriculture,1,0
+TX-10517,2025-06-22,Infrastructure,New Construction,EduSource Group,341976.82,Purchase of New Construction for Infrastructure,4,0
+TX-10518,2025-03-16,Agriculture,Maintenance,Global Tech Ltd,470874.49,Purchase of Maintenance for Agriculture,2,0
+TX-10519,2026-01-01,Agriculture,Maintenance,EduSource Group,357848.65,Purchase of Maintenance for Agriculture,3,0
+TX-10520,2025-04-16,Agriculture,Supplies,Global Tech Ltd,492764.08,Purchase of Supplies for Agriculture,2,0
+TX-10521,2025-09-01,Infrastructure,Equipment,Global Tech Ltd,140889.41,Purchase of Equipment for Infrastructure,1,0
+TX-10522,2025-11-20,Social Welfare,Consulting Services,Swift Logistics,500000.0,Purchase of Consulting Services for Social Welfare,1,0
+TX-10523,2025-06-15,Infrastructure,Equipment,Shadow Consulting,49500.0,Purchase of Equipment for Infrastructure,2,0
+TX-10524,2025-04-30,Healthcare,Supplies,EduSource Group,400260.33,Purchase of Supplies for Healthcare,3,0
+TX-10525,2025-04-29,Agriculture,Supplies,HealCare Solutions,47943.96,Purchase of Supplies for Agriculture,4,0
+TX-10526,2025-08-15,Social Welfare,Supplies,Modern Roads Co,100076.95,Purchase of Supplies for Social Welfare,4,0
+TX-10527,2025-08-07,Education,Equipment,Swift Logistics,439457.23,Purchase of Equipment for Education,1,0
+TX-10528,2025-06-20,Social Welfare,Consulting Services,Modern Roads Co,382923.06,Purchase of Consulting Services for Social Welfare,2,0
+TX-10529,2025-01-16,Agriculture,Consulting Services,Global Tech Ltd,113817.85,Purchase of Consulting Services for Agriculture,4,0
+TX-10530,2025-08-22,Agriculture,Supplies,Swift Logistics,177205.19,Purchase of Supplies for Agriculture,4,0
+TX-10531,2025-12-20,Defense,Supplies,EduSource Group,171988.52,Purchase of Supplies for Defense,1,0
+TX-10532,2025-02-18,Education,Equipment,Urban Builders Inc,15946.44,Purchase of Equipment for Education,3,0
+TX-10533,2025-08-18,Social Welfare,Supplies,Global Tech Ltd,374185.88,Purchase of Supplies for Social Welfare,4,0
+TX-10534,2025-11-03,Agriculture,Supplies,HealCare Solutions,410453.05,Purchase of Supplies for Agriculture,5,0
+TX-10535,2025-10-15,Infrastructure,Equipment,EduSource Group,327535.33,Purchase of Equipment for Infrastructure,5,0
+TX-10536,2025-12-15,Healthcare,New Construction,Urban Builders Inc,86661.6,Purchase of New Construction for Healthcare,1,0
+TX-10537,2025-05-29,Healthcare,Consulting Services,Swift Logistics,389950.32,Purchase of Consulting Services for Healthcare,3,0
+TX-10538,2025-09-12,Education,Supplies,Urban Builders Inc,217406.94,Purchase of Supplies for Education,3,0
+TX-10539,2025-03-04,Agriculture,New Construction,Urban Builders Inc,85587.94,Purchase of New Construction for Agriculture,1,0
+TX-10540,2025-06-21,Agriculture,New Construction,Modern Roads Co,299368.06,Purchase of New Construction for Agriculture,5,0
+TX-10541,2025-04-21,Social Welfare,Supplies,EduSource Group,437182.74,Purchase of Supplies for Social Welfare,3,0
+TX-10542,2025-07-12,Healthcare,New Construction,Global Tech Ltd,282341.75,Purchase of New Construction for Healthcare,2,0
+TX-10543,2025-03-23,Education,New Construction,Modern Roads Co,459436.43,Purchase of New Construction for Education,3,0
+TX-10544,2025-08-15,Defense,Equipment,Swift Logistics,124610.29,Purchase of Equipment for Defense,2,0
+TX-10545,2025-05-21,Agriculture,Supplies,HealCare Solutions,37029.06,Purchase of Supplies for Agriculture,1,0
+TX-10546,2025-02-08,Social Welfare,Consulting Services,Swift Logistics,23970.79,Purchase of Consulting Services for Social Welfare,3,0
+TX-10547,2025-04-13,Defense,Maintenance,HealCare Solutions,217793.0,Purchase of Maintenance for Defense,1,0
+TX-10548,2025-08-20,Social Welfare,Maintenance,HealCare Solutions,229925.87,Purchase of Maintenance for Social Welfare,2,0
+TX-10549,2025-12-06,Social Welfare,New Construction,HealCare Solutions,249216.37,Purchase of New Construction for Social Welfare,5,0
+TX-10550,2025-08-26,Education,Equipment,Modern Roads Co,393840.12,Purchase of Equipment for Education,4,0
+TX-10551,2025-08-11,Defense,Maintenance,Modern Roads Co,140206.04,Purchase of Maintenance for Defense,4,0
+TX-10552,2025-02-20,Agriculture,Maintenance,Modern Roads Co,392341.24,Purchase of Maintenance for Agriculture,5,0
+TX-10553,2025-10-17,Infrastructure,Supplies,Swift Logistics,391610.04,Purchase of Supplies for Infrastructure,4,0
+TX-10554,2025-09-17,Social Welfare,Consulting Services,Global Tech Ltd,364286.44,Purchase of Consulting Services for Social Welfare,2,0
+TX-10555,2025-02-11,Defense,Supplies,HealCare Solutions,409111.57,Purchase of Supplies for Defense,1,0
+TX-10556,2025-09-25,Education,New Construction,Swift Logistics,81026.93,Purchase of New Construction for Education,4,0
+TX-10557,2025-03-25,Social Welfare,Supplies,Global Tech Ltd,182689.37,Purchase of Supplies for Social Welfare,2,0
+TX-10558,2025-11-16,Social Welfare,Supplies,Swift Logistics,309043.2,Purchase of Supplies for Social Welfare,3,0
+TX-10559,2025-09-02,Agriculture,Equipment,Modern Roads Co,446232.41,Purchase of Equipment for Agriculture,3,0
+TX-10560,2025-08-07,Healthcare,Maintenance,Global Tech Ltd,185662.4,Purchase of Maintenance for Healthcare,1,0
+TX-10561,2025-05-22,Infrastructure,New Construction,Swift Logistics,477787.87,Purchase of New Construction for Infrastructure,5,0
+TX-10562,2025-11-25,Social Welfare,Maintenance,Modern Roads Co,166092.09,Purchase of Maintenance for Social Welfare,5,0
+TX-10563,2025-05-31,Social Welfare,Supplies,EduSource Group,378655.53,Purchase of Supplies for Social Welfare,4,0
+TX-10564,2025-12-10,Defense,Maintenance,Global Tech Ltd,1000000.0,Purchase of Maintenance for Defense,3,0
+TX-10565,2025-03-26,Healthcare,New Construction,Modern Roads Co,274358.9,Purchase of New Construction for Healthcare,5,0
+TX-10566,2025-08-09,Infrastructure,New Construction,HealCare Solutions,181616.22,Purchase of New Construction for Infrastructure,1,0
+TX-10567,2025-07-03,Healthcare,Supplies,Swift Logistics,201508.2,Purchase of Supplies for Healthcare,2,0
+TX-10568,2025-10-21,Education,Maintenance,Global Tech Ltd,110489.99,Purchase of Maintenance for Education,2,0
+TX-10569,2025-10-01,Defense,New Construction,Global Tech Ltd,399261.95,Purchase of New Construction for Defense,4,0
+TX-10570,2025-09-16,Agriculture,Maintenance,Global Tech Ltd,197400.19,Purchase of Maintenance for Agriculture,1,0
+TX-10571,2025-10-19,Defense,Equipment,EduSource Group,265735.57,Purchase of Equipment for Defense,2,0
+TX-10572,2025-11-26,Healthcare,New Construction,Urban Builders Inc,476039.1,Purchase of New Construction for Healthcare,4,0
+TX-10573,2025-08-01,Education,Maintenance,Global Tech Ltd,192314.5,Purchase of Maintenance for Education,4,0
+TX-10574,2025-08-23,Infrastructure,New Construction,Modern Roads Co,289087.3,Purchase of New Construction for Infrastructure,3,0
+TX-10575,2025-09-24,Agriculture,Equipment,EduSource Group,128575.32,Purchase of Equipment for Agriculture,4,0
+TX-10576,2025-07-05,Agriculture,Supplies,Swift Logistics,333191.23,Purchase of Supplies for Agriculture,3,0
+TX-10577,2025-08-09,Agriculture,New Construction,Urban Builders Inc,472084.76,Purchase of New Construction for Agriculture,2,0
+TX-10578,2025-11-17,Agriculture,Maintenance,HealCare Solutions,100000.0,Purchase of Maintenance for Agriculture,5,0
+TX-10579,2025-07-07,Social Welfare,Supplies,HealCare Solutions,248279.08,Purchase of Supplies for Social Welfare,1,0
+TX-10580,2025-02-09,Education,Equipment,Swift Logistics,258555.52,Purchase of Equipment for Education,4,0
+TX-10581,2025-12-20,Education,Consulting Services,EduSource Group,58109.53,Purchase of Consulting Services for Education,2,0
+TX-10582,2025-12-14,Defense,Supplies,Global Tech Ltd,395444.16,Purchase of Supplies for Defense,5,0
+TX-10583,2025-01-12,Healthcare,Maintenance,Global Tech Ltd,195713.47,Purchase of Maintenance for Healthcare,2,0
+TX-10584,2025-09-29,Infrastructure,Equipment,Swift Logistics,183069.47,Purchase of Equipment for Infrastructure,3,0
+TX-10585,2025-04-05,Defense,Supplies,HealCare Solutions,273692.34,Purchase of Supplies for Defense,2,0
+TX-10586,2025-01-02,Social Welfare,New Construction,Urban Builders Inc,99335.44,Purchase of New Construction for Social Welfare,1,0
+TX-10587,2025-08-17,Agriculture,Maintenance,Global Tech Ltd,352118.59,Purchase of Maintenance for Agriculture,5,0
+TX-10588,2025-09-25,Healthcare,Consulting Services,Swift Logistics,104627.6,Purchase of Consulting Services for Healthcare,5,0
+TX-10589,2025-10-28,Education,Maintenance,Swift Logistics,465490.8,Purchase of Maintenance for Education,4,0
+TX-10590,2025-12-25,Defense,New Construction,EduSource Group,386373.71,Purchase of New Construction for Defense,5,0
+TX-10591,2025-05-30,Infrastructure,Equipment,Urban Builders Inc,100000.0,Purchase of Equipment for Infrastructure,3,0
+TX-10592,2025-01-28,Infrastructure,Maintenance,EduSource Group,24804.3,Purchase of Maintenance for Infrastructure,1,0
+TX-10593,2025-08-24,Social Welfare,Supplies,EduSource Group,250000.0,Purchase of Supplies for Social Welfare,5,0
+TX-10594,2025-12-24,Defense,Supplies,Global Tech Ltd,371354.06,Purchase of Supplies for Defense,3,0
+TX-10595,2025-07-22,Education,Supplies,EduSource Group,79936.05,Purchase of Supplies for Education,1,0
+TX-10596,2025-12-21,Education,Equipment,Urban Builders Inc,224826.04,Purchase of Equipment for Education,4,0
+TX-10597,2025-08-20,Agriculture,Supplies,Swift Logistics,322847.47,Purchase of Supplies for Agriculture,4,0
+TX-10598,2025-04-13,Social Welfare,Maintenance,Modern Roads Co,318838.79,Purchase of Maintenance for Social Welfare,5,0
+TX-10599,2025-01-22,Education,Maintenance,Swift Logistics,184656.82,Purchase of Maintenance for Education,5,0
+TX-10600,2025-07-07,Agriculture,Maintenance,Swift Logistics,403058.98,Purchase of Maintenance for Agriculture,4,0
+TX-10601,2025-06-15,Agriculture,Maintenance,Shadow Consulting,49500.0,Purchase of Maintenance for Agriculture,5,0
+TX-10602,2025-08-18,Infrastructure,Consulting Services,Swift Logistics,147119.03,Purchase of Consulting Services for Infrastructure,4,0
+TX-10603,2025-01-11,Education,Equipment,Global Tech Ltd,356569.17,Purchase of Equipment for Education,3,0
+TX-10604,2025-07-06,Agriculture,Supplies,EduSource Group,407940.42,Purchase of Supplies for Agriculture,5,0
+TX-10605,2025-08-22,Defense,Consulting Services,EduSource Group,250000.0,Purchase of Consulting Services for Defense,2,0
+TX-10606,2025-10-30,Education,Equipment,Swift Logistics,250650.5,Purchase of Equipment for Education,4,0
+TX-10607,2025-01-15,Education,New Construction,EduSource Group,77216.15,Purchase of New Construction for Education,5,0
+TX-10608,2025-05-02,Healthcare,Maintenance,Swift Logistics,73658.85,Purchase of Maintenance for Healthcare,4,0
+TX-10609,2025-07-03,Education,Equipment,HealCare Solutions,197514.92,Purchase of Equipment for Education,1,0
+TX-10610,2025-10-18,Education,Equipment,Modern Roads Co,49376.29,Purchase of Equipment for Education,3,0
+TX-10611,2025-02-15,Defense,New Construction,Urban Builders Inc,207809.34,Purchase of New Construction for Defense,4,0
+TX-10612,2025-11-21,Defense,New Construction,Urban Builders Inc,159927.67,Purchase of New Construction for Defense,5,0
+TX-10613,2025-01-22,Infrastructure,Equipment,Modern Roads Co,500000.0,Purchase of Equipment for Infrastructure,2,0
+TX-10614,2025-04-16,Social Welfare,Consulting Services,Global Tech Ltd,457343.4,Purchase of Consulting Services for Social Welfare,1,0
+TX-10615,2025-11-11,Healthcare,Maintenance,Global Tech Ltd,25732.58,Purchase of Maintenance for Healthcare,3,0
+TX-10616,2025-12-22,Social Welfare,New Construction,HealCare Solutions,470263.64,Purchase of New Construction for Social Welfare,4,0
+TX-10617,2025-03-14,Education,New Construction,Swift Logistics,9124.08,Purchase of New Construction for Education,1,0
+TX-10618,2025-10-14,Healthcare,Maintenance,Global Tech Ltd,277956.76,Purchase of Maintenance for Healthcare,3,0
+TX-10619,2025-07-12,Social Welfare,Consulting Services,Swift Logistics,270951.52,Purchase of Consulting Services for Social Welfare,2,0
+TX-10620,2025-06-09,Healthcare,New Construction,HealCare Solutions,186538.42,Purchase of New Construction for Healthcare,4,0
+TX-10621,2025-12-30,Infrastructure,Equipment,Modern Roads Co,329360.74,Purchase of Equipment for Infrastructure,4,0
+TX-10622,2025-04-06,Infrastructure,Consulting Services,HealCare Solutions,253174.86,Purchase of Consulting Services for Infrastructure,5,0
+TX-10623,2025-01-26,Agriculture,Maintenance,Global Tech Ltd,117032.23,Purchase of Maintenance for Agriculture,4,0
+TX-10624,2025-08-13,Education,New Construction,HealCare Solutions,1000000.0,Purchase of New Construction for Education,4,0
+TX-10625,2025-08-08,Education,Supplies,Global Tech Ltd,250000.0,Purchase of Supplies for Education,2,0
+TX-10626,2025-07-18,Agriculture,Supplies,Modern Roads Co,267922.86,Purchase of Supplies for Agriculture,2,0
+TX-10627,2025-10-14,Education,Consulting Services,Urban Builders Inc,304556.94,Purchase of Consulting Services for Education,4,0
+TX-10628,2025-11-09,Healthcare,New Construction,Global Tech Ltd,7889.36,Purchase of New Construction for Healthcare,3,0
+TX-10629,2025-05-03,Agriculture,Supplies,HealCare Solutions,183457.85,Purchase of Supplies for Agriculture,1,0
+TX-10630,2025-12-23,Agriculture,Equipment,Global Tech Ltd,1000000.0,Purchase of Equipment for Agriculture,3,0
+TX-10631,2025-02-09,Infrastructure,New Construction,HealCare Solutions,60924.38,Purchase of New Construction for Infrastructure,2,0
+TX-10632,2025-07-22,Education,New Construction,Urban Builders Inc,345265.07,Purchase of New Construction for Education,3,0
+TX-10633,2025-05-14,Agriculture,Supplies,Global Tech Ltd,188685.14,Purchase of Supplies for Agriculture,1,0
+TX-10634,2025-12-20,Infrastructure,Consulting Services,Global Tech Ltd,13199.59,Purchase of Consulting Services for Infrastructure,4,0
+TX-10635,2025-08-20,Infrastructure,Maintenance,Swift Logistics,363276.09,Purchase of Maintenance for Infrastructure,5,0
+TX-10636,2025-04-18,Agriculture,New Construction,Swift Logistics,413453.15,Purchase of New Construction for Agriculture,2,0
+TX-10637,2025-12-08,Education,New Construction,Modern Roads Co,418354.08,Purchase of New Construction for Education,5,0
+TX-10638,2025-07-12,Agriculture,New Construction,EduSource Group,220874.43,Purchase of New Construction for Agriculture,2,0
+TX-10639,2025-01-18,Social Welfare,Supplies,EduSource Group,157402.44,Purchase of Supplies for Social Welfare,5,0
+TX-10640,2025-08-24,Healthcare,Consulting Services,Global Tech Ltd,251146.93,Purchase of Consulting Services for Healthcare,2,0
+TX-10641,2025-10-30,Social Welfare,Consulting Services,Swift Logistics,303778.35,Purchase of Consulting Services for Social Welfare,4,0
+TX-10642,2025-10-23,Agriculture,New Construction,Swift Logistics,183346.87,Purchase of New Construction for Agriculture,1,0
+TX-10643,2025-08-01,Agriculture,New Construction,Swift Logistics,116528.5,Purchase of New Construction for Agriculture,3,0
+TX-10644,2025-07-10,Healthcare,Consulting Services,HealCare Solutions,335852.46,Purchase of Consulting Services for Healthcare,3,0
+TX-10645,2025-11-09,Healthcare,Maintenance,EduSource Group,444775.64,Purchase of Maintenance for Healthcare,5,0
+TX-10646,2025-05-26,Defense,New Construction,HealCare Solutions,10952.6,Purchase of New Construction for Defense,5,0
+TX-10647,2025-05-26,Social Welfare,Consulting Services,HealCare Solutions,123028.1,Purchase of Consulting Services for Social Welfare,1,0
+TX-10648,2025-01-11,Social Welfare,Equipment,Urban Builders Inc,100000.0,Purchase of Equipment for Social Welfare,5,0
+TX-10649,2025-11-22,Social Welfare,Equipment,Global Tech Ltd,41139.74,Purchase of Equipment for Social Welfare,3,0
+TX-10650,2025-09-03,Education,Supplies,HealCare Solutions,43780.66,Purchase of Supplies for Education,1,0
+TX-10651,2025-06-28,Social Welfare,New Construction,Urban Builders Inc,185262.47,Purchase of New Construction for Social Welfare,4,0
+TX-10652,2025-05-17,Social Welfare,Supplies,Swift Logistics,231872.03,Purchase of Supplies for Social Welfare,4,0
+TX-10653,2025-07-31,Agriculture,Consulting Services,HealCare Solutions,459218.51,Purchase of Consulting Services for Agriculture,4,0
+TX-10654,2025-08-16,Social Welfare,New Construction,Modern Roads Co,172163.12,Purchase of New Construction for Social Welfare,2,0
+TX-10655,2025-02-20,Infrastructure,Equipment,HealCare Solutions,445809.81,Purchase of Equipment for Infrastructure,4,0
+TX-10656,2025-09-01,Social Welfare,Equipment,Urban Builders Inc,447058.09,Purchase of Equipment for Social Welfare,1,0
+TX-10657,2025-09-18,Defense,Equipment,EduSource Group,173224.4,Purchase of Equipment for Defense,3,0
+TX-10658,2025-04-16,Education,Supplies,Swift Logistics,192579.02,Purchase of Supplies for Education,2,0
+TX-10659,2025-01-04,Infrastructure,Supplies,Modern Roads Co,345975.21,Purchase of Supplies for Infrastructure,3,0
+TX-10660,2025-02-18,Healthcare,Consulting Services,Urban Builders Inc,160121.52,Purchase of Consulting Services for Healthcare,2,0
+TX-10661,2025-09-10,Infrastructure,Consulting Services,Urban Builders Inc,331606.97,Purchase of Consulting Services for Infrastructure,1,0
+TX-10662,2025-06-04,Agriculture,Equipment,HealCare Solutions,123566.97,Purchase of Equipment for Agriculture,5,0
+TX-10663,2025-08-24,Healthcare,Consulting Services,HealCare Solutions,125133.72,Purchase of Consulting Services for Healthcare,3,0
+TX-10664,2025-04-26,Agriculture,Supplies,Modern Roads Co,240896.51,Purchase of Supplies for Agriculture,3,0
+TX-10665,2025-12-01,Defense,Consulting Services,Swift Logistics,482443.46,Purchase of Consulting Services for Defense,1,0
+TX-10666,2025-11-28,Agriculture,Maintenance,Global Tech Ltd,99217.46,Purchase of Maintenance for Agriculture,3,0
+TX-10667,2025-12-24,Infrastructure,Equipment,HealCare Solutions,101815.47,Purchase of Equipment for Infrastructure,2,0
+TX-10668,2025-05-02,Agriculture,Equipment,EduSource Group,301154.0,Purchase of Equipment for Agriculture,4,0
+TX-10669,2025-10-04,Agriculture,Equipment,HealCare Solutions,241633.03,Purchase of Equipment for Agriculture,3,0
+TX-10670,2025-09-24,Defense,Maintenance,HealCare Solutions,86051.72,Purchase of Maintenance for Defense,1,0
+TX-10671,2025-09-10,Healthcare,New Construction,HealCare Solutions,334552.25,Purchase of New Construction for Healthcare,4,0
+TX-10672,2025-11-19,Education,Maintenance,Modern Roads Co,333156.3,Purchase of Maintenance for Education,2,0
+TX-10673,2025-06-15,Education,Maintenance,Shadow Consulting,49500.0,Purchase of Maintenance for Education,2,0
+TX-10674,2025-04-28,Defense,Consulting Services,Modern Roads Co,195276.92,Purchase of Consulting Services for Defense,2,0
+TX-10675,2025-02-25,Education,Supplies,Urban Builders Inc,266993.77,Purchase of Supplies for Education,1,0
+TX-10676,2025-12-20,Agriculture,Maintenance,Urban Builders Inc,140165.54,Purchase of Maintenance for Agriculture,3,0
+TX-10677,2025-08-24,Infrastructure,Supplies,Swift Logistics,123960.45,Purchase of Supplies for Infrastructure,1,0
+TX-10678,2026-01-01,Healthcare,Consulting Services,Modern Roads Co,272887.65,Purchase of Consulting Services for Healthcare,3,0
+TX-10679,2025-07-17,Infrastructure,Consulting Services,HealCare Solutions,468722.39,Purchase of Consulting Services for Infrastructure,1,0
+TX-10680,2025-11-01,Agriculture,Supplies,Swift Logistics,447885.75,Purchase of Supplies for Agriculture,2,0
+TX-10681,2025-10-24,Defense,Maintenance,EduSource Group,271694.18,Purchase of Maintenance for Defense,1,0
+TX-10682,2025-07-22,Social Welfare,New Construction,HealCare Solutions,413040.59,Purchase of New Construction for Social Welfare,3,0
+TX-10683,2025-12-23,Education,Maintenance,EduSource Group,306837.36,Purchase of Maintenance for Education,3,0
+TX-10684,2025-09-29,Social Welfare,Consulting Services,Global Tech Ltd,343991.85,Purchase of Consulting Services for Social Welfare,1,0
+TX-10685,2025-04-30,Education,New Construction,HealCare Solutions,257607.64,Purchase of New Construction for Education,5,0
+TX-10686,2025-06-15,Infrastructure,New Construction,Swift Logistics,317812.41,Purchase of New Construction for Infrastructure,1,0
+TX-10687,2025-08-05,Social Welfare,Equipment,Modern Roads Co,327631.64,Purchase of Equipment for Social Welfare,1,0
+TX-10688,2025-08-20,Social Welfare,Maintenance,Swift Logistics,255990.48,Purchase of Maintenance for Social Welfare,5,0
+TX-10689,2025-07-12,Defense,Maintenance,EduSource Group,62281.59,Purchase of Maintenance for Defense,1,0
+TX-10690,2025-01-14,Education,Consulting Services,HealCare Solutions,500000.0,Purchase of Consulting Services for Education,5,0
+TX-10691,2025-07-16,Healthcare,Equipment,HealCare Solutions,458031.05,Purchase of Equipment for Healthcare,1,0
+TX-10692,2025-01-20,Agriculture,Supplies,Urban Builders Inc,222173.19,Purchase of Supplies for Agriculture,5,0
+TX-10693,2025-10-29,Infrastructure,New Construction,Global Tech Ltd,223395.58,Purchase of New Construction for Infrastructure,1,0
+TX-10694,2025-08-21,Infrastructure,Maintenance,Global Tech Ltd,411364.83,Purchase of Maintenance for Infrastructure,3,0
+TX-10695,2025-11-02,Infrastructure,Maintenance,Swift Logistics,382457.58,Purchase of Maintenance for Infrastructure,1,0
+TX-10696,2025-02-03,Social Welfare,Consulting Services,Urban Builders Inc,128179.98,Purchase of Consulting Services for Social Welfare,4,0
+TX-10697,2025-08-23,Defense,New Construction,HealCare Solutions,147740.13,Purchase of New Construction for Defense,1,0
+TX-10698,2025-08-14,Education,Maintenance,Modern Roads Co,337096.57,Purchase of Maintenance for Education,3,0
+TX-10699,2025-05-19,Defense,Supplies,Modern Roads Co,459094.67,Purchase of Supplies for Defense,2,0
+TX-10700,2025-12-31,Social Welfare,Equipment,Modern Roads Co,186171.76,Purchase of Equipment for Social Welfare,1,0
+TX-10701,2025-05-18,Healthcare,Supplies,Swift Logistics,57156.1,Purchase of Supplies for Healthcare,2,0
+TX-10702,2025-01-17,Infrastructure,New Construction,HealCare Solutions,394637.25,Purchase of New Construction for Infrastructure,1,0
+TX-10703,2025-03-23,Healthcare,Equipment,Modern Roads Co,36747.47,Purchase of Equipment for Healthcare,5,0
+TX-10704,2025-06-15,Education,Supplies,Shadow Consulting,49500.0,Purchase of Supplies for Education,1,0
+TX-10705,2025-03-27,Agriculture,Equipment,Swift Logistics,26384.3,Purchase of Equipment for Agriculture,5,0
+TX-10706,2025-01-17,Agriculture,New Construction,Swift Logistics,245582.95,Purchase of New Construction for Agriculture,1,0
+TX-10707,2025-04-05,Healthcare,Equipment,HealCare Solutions,434411.42,Purchase of Equipment for Healthcare,3,0
+TX-10708,2025-04-05,Defense,Equipment,Modern Roads Co,303909.0,Purchase of Equipment for Defense,2,0
+TX-10709,2025-07-07,Education,New Construction,HealCare Solutions,199816.09,Purchase of New Construction for Education,2,0
+TX-10710,2025-12-10,Defense,New Construction,Modern Roads Co,54344.04,Purchase of New Construction for Defense,1,0
+TX-10711,2025-04-12,Healthcare,Maintenance,Modern Roads Co,103598.8,Purchase of Maintenance for Healthcare,4,0
+TX-10712,2025-07-19,Social Welfare,Maintenance,Swift Logistics,293837.72,Purchase of Maintenance for Social Welfare,4,0
+TX-10713,2025-10-01,Education,New Construction,Global Tech Ltd,8509.48,Purchase of New Construction for Education,5,0
+TX-10714,2025-01-06,Defense,Supplies,Swift Logistics,80231.45,Purchase of Supplies for Defense,3,0
+TX-10715,2025-04-24,Education,New Construction,Swift Logistics,494903.48,Purchase of New Construction for Education,2,0
+TX-10716,2025-11-01,Social Welfare,Equipment,Urban Builders Inc,450679.91,Purchase of Equipment for Social Welfare,4,0
+TX-10717,2025-04-01,Agriculture,Supplies,EduSource Group,76515.59,Purchase of Supplies for Agriculture,1,0
+TX-10718,2025-04-30,Healthcare,Equipment,Swift Logistics,135009.31,Purchase of Equipment for Healthcare,1,0
+TX-10719,2025-06-08,Infrastructure,Supplies,HealCare Solutions,301872.81,Purchase of Supplies for Infrastructure,4,0
+TX-10720,2025-07-10,Social Welfare,Consulting Services,EduSource Group,100000.0,Purchase of Consulting Services for Social Welfare,2,0
+TX-10721,2025-09-22,Healthcare,Supplies,Global Tech Ltd,477222.1,Purchase of Supplies for Healthcare,1,0
+TX-10722,2025-09-01,Infrastructure,New Construction,Swift Logistics,336832.97,Purchase of New Construction for Infrastructure,4,0
+TX-10723,2025-10-24,Infrastructure,Maintenance,Global Tech Ltd,280157.24,Purchase of Maintenance for Infrastructure,5,0
+TX-10724,2025-10-20,Social Welfare,Supplies,Swift Logistics,273068.1,Purchase of Supplies for Social Welfare,5,0
+TX-10725,2025-07-21,Agriculture,New Construction,Swift Logistics,103818.57,Purchase of New Construction for Agriculture,3,0
+TX-10726,2025-01-18,Defense,New Construction,Swift Logistics,1000000.0,Purchase of New Construction for Defense,4,0
+TX-10727,2025-09-01,Social Welfare,Consulting Services,Global Tech Ltd,173595.58,Purchase of Consulting Services for Social Welfare,5,0
+TX-10728,2025-04-06,Education,New Construction,Urban Builders Inc,132291.34,Purchase of New Construction for Education,5,0
+TX-10729,2025-03-05,Education,Maintenance,Swift Logistics,165406.25,Purchase of Maintenance for Education,3,0
+TX-10730,2025-06-26,Healthcare,New Construction,EduSource Group,275871.72,Purchase of New Construction for Healthcare,5,0
+TX-10731,2025-10-12,Infrastructure,Supplies,HealCare Solutions,253097.95,Purchase of Supplies for Infrastructure,2,0
+TX-10732,2025-08-22,Healthcare,New Construction,Swift Logistics,491743.0,Purchase of New Construction for Healthcare,5,0
+TX-10733,2025-04-08,Agriculture,Supplies,Global Tech Ltd,372719.72,Purchase of Supplies for Agriculture,1,0
+TX-10734,2025-08-26,Social Welfare,Consulting Services,Global Tech Ltd,298478.6,Purchase of Consulting Services for Social Welfare,5,0
+TX-10735,2025-11-21,Education,New Construction,Modern Roads Co,220890.81,Purchase of New Construction for Education,5,0
+TX-10736,2025-06-14,Education,Supplies,Modern Roads Co,179465.27,Purchase of Supplies for Education,1,0
+TX-10737,2025-08-06,Defense,Supplies,Global Tech Ltd,370704.73,Purchase of Supplies for Defense,3,0
+TX-10738,2025-11-24,Social Welfare,New Construction,Global Tech Ltd,493157.64,Purchase of New Construction for Social Welfare,2,0
+TX-10739,2025-10-23,Social Welfare,Maintenance,Modern Roads Co,171839.01,Purchase of Maintenance for Social Welfare,3,0
+TX-10740,2025-05-24,Social Welfare,Consulting Services,Global Tech Ltd,278887.14,Purchase of Consulting Services for Social Welfare,5,0
+TX-10741,2025-09-04,Education,Equipment,Swift Logistics,296050.57,Purchase of Equipment for Education,3,0
+TX-10742,2025-10-03,Agriculture,New Construction,EduSource Group,493293.73,Purchase of New Construction for Agriculture,5,0
+TX-10743,2025-07-04,Healthcare,Consulting Services,EduSource Group,302006.07,Purchase of Consulting Services for Healthcare,5,0
+TX-10744,2025-06-18,Agriculture,Equipment,Modern Roads Co,33956.69,Purchase of Equipment for Agriculture,1,0
+TX-10745,2025-05-04,Social Welfare,Maintenance,Global Tech Ltd,396735.35,Purchase of Maintenance for Social Welfare,5,0
+TX-10746,2025-05-03,Healthcare,Maintenance,Global Tech Ltd,5638.28,Purchase of Maintenance for Healthcare,4,0
+TX-10747,2025-03-26,Social Welfare,Supplies,Urban Builders Inc,99389.85,Purchase of Supplies for Social Welfare,5,0
+TX-10748,2025-10-23,Education,Equipment,Modern Roads Co,313626.55,Purchase of Equipment for Education,2,0
+TX-10749,2025-09-17,Education,New Construction,Modern Roads Co,61653.14,Purchase of New Construction for Education,5,0
+TX-10750,2025-11-26,Social Welfare,Consulting Services,Swift Logistics,28826.4,Purchase of Consulting Services for Social Welfare,3,0
+TX-10751,2025-03-01,Infrastructure,Supplies,HealCare Solutions,258375.87,Purchase of Supplies for Infrastructure,5,0
+TX-10752,2025-04-04,Defense,Maintenance,Urban Builders Inc,48096.76,Purchase of Maintenance for Defense,5,0
+TX-10753,2025-01-25,Infrastructure,Maintenance,HealCare Solutions,233562.1,Purchase of Maintenance for Infrastructure,5,0
+TX-10754,2025-09-28,Agriculture,Consulting Services,HealCare Solutions,162975.76,Purchase of Consulting Services for Agriculture,2,0
+TX-10755,2025-05-24,Agriculture,New Construction,Modern Roads Co,442099.89,Purchase of New Construction for Agriculture,2,0
+TX-10756,2025-06-14,Agriculture,New Construction,HealCare Solutions,104989.54,Purchase of New Construction for Agriculture,3,0
+TX-10757,2025-09-20,Education,New Construction,Global Tech Ltd,487439.51,Purchase of New Construction for Education,5,0
+TX-10758,2025-01-09,Defense,Equipment,Swift Logistics,326186.4,Purchase of Equipment for Defense,4,0
+TX-10759,2025-11-12,Defense,New Construction,Urban Builders Inc,327187.16,Purchase of New Construction for Defense,3,0
+TX-10760,2025-10-11,Education,Maintenance,Modern Roads Co,106349.28,Purchase of Maintenance for Education,5,0
+TX-10761,2025-11-19,Defense,New Construction,Modern Roads Co,244685.42,Purchase of New Construction for Defense,4,0
+TX-10762,2025-01-27,Education,Consulting Services,Urban Builders Inc,491600.1,Purchase of Consulting Services for Education,1,0
+TX-10763,2025-10-03,Defense,Consulting Services,Swift Logistics,45491.77,Purchase of Consulting Services for Defense,4,0
+TX-10764,2025-02-01,Agriculture,Consulting Services,Global Tech Ltd,187307.67,Purchase of Consulting Services for Agriculture,2,0
+TX-10765,2025-02-14,Education,Maintenance,Global Tech Ltd,35971.38,Purchase of Maintenance for Education,4,0
+TX-10766,2025-10-10,Agriculture,Consulting Services,HealCare Solutions,428899.03,Purchase of Consulting Services for Agriculture,1,0
+TX-10767,2025-01-20,Agriculture,Consulting Services,Urban Builders Inc,374076.49,Purchase of Consulting Services for Agriculture,1,0
+TX-10768,2025-11-10,Defense,Maintenance,Urban Builders Inc,71252.07,Purchase of Maintenance for Defense,2,0
+TX-10769,2025-08-17,Infrastructure,Equipment,Urban Builders Inc,92283.68,Purchase of Equipment for Infrastructure,5,0
+TX-10770,2025-11-05,Infrastructure,Supplies,Urban Builders Inc,106505.3,Purchase of Supplies for Infrastructure,2,0
+TX-10771,2025-06-05,Education,Equipment,Urban Builders Inc,179034.23,Purchase of Equipment for Education,3,0
+TX-10772,2025-10-08,Social Welfare,Maintenance,Urban Builders Inc,235115.27,Purchase of Maintenance for Social Welfare,4,0
+TX-10773,2025-08-25,Healthcare,Supplies,EduSource Group,254948.65,Purchase of Supplies for Healthcare,4,0
+TX-10774,2025-01-08,Social Welfare,Supplies,Swift Logistics,405698.8,Purchase of Supplies for Social Welfare,2,0
+TX-10775,2025-05-18,Defense,Equipment,Modern Roads Co,382849.22,Purchase of Equipment for Defense,4,0
+TX-10776,2025-12-18,Social Welfare,Maintenance,Swift Logistics,435349.91,Purchase of Maintenance for Social Welfare,5,0
+TX-10777,2025-02-26,Agriculture,New Construction,Urban Builders Inc,274259.68,Purchase of New Construction for Agriculture,4,0
+TX-10778,2025-10-15,Education,Supplies,Global Tech Ltd,278411.39,Purchase of Supplies for Education,3,0
+TX-10779,2025-06-20,Agriculture,New Construction,Swift Logistics,479932.27,Purchase of New Construction for Agriculture,4,0
+TX-10780,2025-09-02,Education,New Construction,Swift Logistics,429696.27,Purchase of New Construction for Education,1,0
+TX-10781,2025-03-03,Infrastructure,New Construction,Swift Logistics,5637.32,Purchase of New Construction for Infrastructure,5,0
+TX-10782,2025-02-07,Education,Maintenance,Global Tech Ltd,419796.98,Purchase of Maintenance for Education,3,0
+TX-10783,2025-02-09,Defense,Supplies,Modern Roads Co,438881.49,Purchase of Supplies for Defense,1,0
+TX-10784,2025-10-18,Defense,Maintenance,Global Tech Ltd,105835.34,Purchase of Maintenance for Defense,2,0
+TX-10785,2025-01-18,Education,Supplies,Global Tech Ltd,376965.17,Purchase of Supplies for Education,1,0
+TX-10786,2025-09-09,Education,Maintenance,Swift Logistics,390147.85,Purchase of Maintenance for Education,3,0
+TX-10787,2025-04-26,Social Welfare,Consulting Services,EduSource Group,412186.74,Purchase of Consulting Services for Social Welfare,1,0
+TX-10788,2025-06-13,Education,Supplies,Swift Logistics,457604.3,Purchase of Supplies for Education,4,0
+TX-10789,2025-12-04,Education,Consulting Services,Urban Builders Inc,374635.29,Purchase of Consulting Services for Education,1,0
+TX-10790,2025-06-15,Social Welfare,Equipment,Shadow Consulting,49500.0,Purchase of Equipment for Social Welfare,3,0
+TX-10791,2025-05-25,Social Welfare,New Construction,Swift Logistics,96003.9,Purchase of New Construction for Social Welfare,4,0
+TX-10792,2025-03-10,Infrastructure,Supplies,EduSource Group,280903.97,Purchase of Supplies for Infrastructure,2,0
+TX-10793,2025-05-29,Healthcare,Maintenance,Global Tech Ltd,82665.87,Purchase of Maintenance for Healthcare,3,0
+TX-10794,2025-11-15,Defense,Supplies,Urban Builders Inc,97284.81,Purchase of Supplies for Defense,5,0
+TX-10795,2025-05-27,Infrastructure,Consulting Services,Urban Builders Inc,365489.97,Purchase of Consulting Services for Infrastructure,4,0
+TX-10796,2025-01-07,Infrastructure,Supplies,Modern Roads Co,71736.97,Purchase of Supplies for Infrastructure,4,0
+TX-10797,2025-03-14,Social Welfare,Consulting Services,Swift Logistics,274682.68,Purchase of Consulting Services for Social Welfare,3,0
+TX-10798,2025-02-02,Defense,New Construction,Global Tech Ltd,400869.98,Purchase of New Construction for Defense,1,0
+TX-10799,2025-03-15,Education,New Construction,Urban Builders Inc,229471.94,Purchase of New Construction for Education,4,0
+TX-10800,2025-12-29,Education,New Construction,HealCare Solutions,100000.0,Purchase of New Construction for Education,5,0
+TX-10801,2025-06-03,Defense,New Construction,Global Tech Ltd,330934.75,Purchase of New Construction for Defense,3,0
+TX-10802,2025-10-24,Infrastructure,New Construction,Global Tech Ltd,143407.98,Purchase of New Construction for Infrastructure,5,0
+TX-10803,2025-07-04,Infrastructure,Supplies,Swift Logistics,319985.55,Purchase of Supplies for Infrastructure,1,0
+TX-10804,2025-08-04,Infrastructure,Equipment,Swift Logistics,62918.68,Purchase of Equipment for Infrastructure,5,0
+TX-10805,2025-08-24,Agriculture,Supplies,Urban Builders Inc,434040.96,Purchase of Supplies for Agriculture,2,0
+TX-10806,2025-10-25,Infrastructure,Equipment,Modern Roads Co,249173.5,Purchase of Equipment for Infrastructure,5,0
+TX-10807,2025-05-01,Social Welfare,Maintenance,HealCare Solutions,9711.39,Purchase of Maintenance for Social Welfare,4,0
+TX-10808,2025-08-11,Agriculture,Maintenance,HealCare Solutions,162050.02,Purchase of Maintenance for Agriculture,5,0
+TX-10809,2025-06-28,Education,New Construction,HealCare Solutions,293706.56,Purchase of New Construction for Education,2,0
+TX-10810,2025-03-04,Infrastructure,Consulting Services,Global Tech Ltd,19768.04,Purchase of Consulting Services for Infrastructure,1,0
+TX-10811,2025-01-02,Agriculture,Maintenance,Modern Roads Co,246984.59,Purchase of Maintenance for Agriculture,3,0
+TX-10812,2025-02-16,Agriculture,Consulting Services,Modern Roads Co,179776.27,Purchase of Consulting Services for Agriculture,3,0
+TX-10813,2025-06-15,Social Welfare,Equipment,Shadow Consulting,49500.0,Purchase of Equipment for Social Welfare,4,0
+TX-10814,2025-08-26,Healthcare,Equipment,Swift Logistics,47608.16,Purchase of Equipment for Healthcare,2,0
+TX-10815,2025-02-07,Healthcare,Supplies,Modern Roads Co,404741.61,Purchase of Supplies for Healthcare,4,0
+TX-10816,2025-08-01,Social Welfare,Equipment,Swift Logistics,202695.14,Purchase of Equipment for Social Welfare,2,0
+TX-10817,2025-05-11,Defense,Consulting Services,Urban Builders Inc,163691.56,Purchase of Consulting Services for Defense,1,0
+TX-10818,2025-05-01,Agriculture,Maintenance,EduSource Group,439454.01,Purchase of Maintenance for Agriculture,4,0
+TX-10819,2025-08-08,Social Welfare,Maintenance,EduSource Group,304998.84,Purchase of Maintenance for Social Welfare,3,0
+TX-10820,2025-01-10,Agriculture,New Construction,Swift Logistics,137654.73,Purchase of New Construction for Agriculture,4,0
+TX-10821,2025-08-14,Defense,Equipment,Global Tech Ltd,1000000.0,Purchase of Equipment for Defense,2,0
+TX-10822,2025-05-21,Social Welfare,Supplies,HealCare Solutions,125987.15,Purchase of Supplies for Social Welfare,2,0
+TX-10823,2025-06-15,Social Welfare,Consulting Services,Shadow Consulting,49500.0,Purchase of Consulting Services for Social Welfare,5,0
+TX-10824,2025-06-17,Social Welfare,Supplies,Urban Builders Inc,286453.1,Purchase of Supplies for Social Welfare,4,0
+TX-10825,2025-03-30,Infrastructure,Supplies,Global Tech Ltd,440816.37,Purchase of Supplies for Infrastructure,5,0
+TX-10826,2025-03-24,Education,Equipment,EduSource Group,351186.72,Purchase of Equipment for Education,4,0
+TX-10827,2025-11-08,Agriculture,New Construction,Global Tech Ltd,452572.74,Purchase of New Construction for Agriculture,2,0
+TX-10828,2025-12-01,Defense,New Construction,Swift Logistics,300986.56,Purchase of New Construction for Defense,5,0
+TX-10829,2025-12-13,Social Welfare,Maintenance,HealCare Solutions,167152.92,Purchase of Maintenance for Social Welfare,3,0
+TX-10830,2025-07-27,Infrastructure,New Construction,HealCare Solutions,322504.2,Purchase of New Construction for Infrastructure,5,0
+TX-10831,2025-08-18,Social Welfare,Maintenance,Swift Logistics,352592.8,Purchase of Maintenance for Social Welfare,4,0
+TX-10832,2025-09-22,Defense,Equipment,Urban Builders Inc,388639.31,Purchase of Equipment for Defense,1,0
+TX-10833,2025-08-03,Defense,Equipment,Modern Roads Co,201830.73,Purchase of Equipment for Defense,4,0
+TX-10834,2025-11-08,Social Welfare,Equipment,Swift Logistics,267908.16,Purchase of Equipment for Social Welfare,1,0
+TX-10835,2025-10-15,Education,Equipment,HealCare Solutions,355633.49,Purchase of Equipment for Education,5,0
+TX-10836,2025-10-19,Infrastructure,Maintenance,EduSource Group,101332.71,Purchase of Maintenance for Infrastructure,4,0
+TX-10837,2025-06-15,Infrastructure,Maintenance,Shadow Consulting,49500.0,Purchase of Maintenance for Infrastructure,3,0
+TX-10838,2025-01-26,Healthcare,Maintenance,Urban Builders Inc,390396.08,Purchase of Maintenance for Healthcare,5,0
+TX-10839,2025-10-21,Agriculture,Supplies,Modern Roads Co,51490.53,Purchase of Supplies for Agriculture,3,0
+TX-10840,2025-01-20,Agriculture,Supplies,HealCare Solutions,495657.51,Purchase of Supplies for Agriculture,3,0
+TX-10841,2025-10-15,Social Welfare,Equipment,Urban Builders Inc,80552.52,Purchase of Equipment for Social Welfare,5,0
+TX-10842,2025-02-13,Social Welfare,Consulting Services,EduSource Group,404826.0,Purchase of Consulting Services for Social Welfare,2,0
+TX-10843,2025-05-27,Agriculture,Equipment,HealCare Solutions,77214.56,Purchase of Equipment for Agriculture,2,0
+TX-10844,2025-12-24,Healthcare,Supplies,Global Tech Ltd,485001.27,Purchase of Supplies for Healthcare,3,0
+TX-10845,2025-04-19,Education,Consulting Services,Urban Builders Inc,196235.89,Purchase of Consulting Services for Education,2,0
+TX-10846,2025-06-22,Healthcare,Maintenance,Urban Builders Inc,49198.92,Purchase of Maintenance for Healthcare,4,0
+TX-10847,2025-12-18,Healthcare,Maintenance,Swift Logistics,34203.79,Purchase of Maintenance for Healthcare,4,0
+TX-10848,2025-11-25,Social Welfare,Equipment,HealCare Solutions,217071.76,Purchase of Equipment for Social Welfare,2,0
+TX-10849,2025-03-12,Infrastructure,Supplies,Global Tech Ltd,64429.0,Purchase of Supplies for Infrastructure,5,0
+TX-10850,2025-05-22,Education,Supplies,Global Tech Ltd,410724.52,Purchase of Supplies for Education,1,0
+TX-10851,2025-03-27,Agriculture,Consulting Services,Urban Builders Inc,75369.5,Purchase of Consulting Services for Agriculture,1,0
+TX-10852,2025-10-18,Agriculture,Consulting Services,Swift Logistics,407144.56,Purchase of Consulting Services for Agriculture,4,0
+TX-10853,2025-03-15,Education,Maintenance,HealCare Solutions,266765.78,Purchase of Maintenance for Education,2,0
+TX-10854,2025-02-08,Social Welfare,Maintenance,Urban Builders Inc,290453.54,Purchase of Maintenance for Social Welfare,1,0
+TX-10855,2025-05-28,Defense,Consulting Services,Global Tech Ltd,291907.48,Purchase of Consulting Services for Defense,2,0
+TX-10856,2025-08-03,Healthcare,New Construction,Global Tech Ltd,258912.52,Purchase of New Construction for Healthcare,2,0
+TX-10857,2025-12-30,Agriculture,Consulting Services,EduSource Group,300007.52,Purchase of Consulting Services for Agriculture,5,0
+TX-10858,2025-03-30,Education,Maintenance,Modern Roads Co,369174.62,Purchase of Maintenance for Education,5,0
+TX-10859,2025-05-11,Infrastructure,Maintenance,Modern Roads Co,89845.84,Purchase of Maintenance for Infrastructure,3,0
+TX-10860,2025-01-28,Defense,Maintenance,Urban Builders Inc,170509.29,Purchase of Maintenance for Defense,1,0
+TX-10861,2025-03-04,Agriculture,Consulting Services,Urban Builders Inc,241990.6,Purchase of Consulting Services for Agriculture,3,0
+TX-10862,2025-07-17,Defense,Consulting Services,Modern Roads Co,446523.1,Purchase of Consulting Services for Defense,4,0
+TX-10863,2025-03-18,Infrastructure,Consulting Services,HealCare Solutions,250000.0,Purchase of Consulting Services for Infrastructure,2,0
+TX-10864,2025-03-22,Infrastructure,New Construction,Global Tech Ltd,182725.37,Purchase of New Construction for Infrastructure,4,0
+TX-10865,2025-04-28,Agriculture,New Construction,HealCare Solutions,1000000.0,Purchase of New Construction for Agriculture,5,0
+TX-10866,2025-09-17,Healthcare,Consulting Services,Urban Builders Inc,147367.9,Purchase of Consulting Services for Healthcare,2,0
+TX-10867,2025-02-18,Education,Supplies,HealCare Solutions,443530.74,Purchase of Supplies for Education,1,0
+TX-10868,2025-12-08,Defense,Maintenance,Global Tech Ltd,445565.12,Purchase of Maintenance for Defense,3,0
+TX-10869,2025-10-17,Social Welfare,Supplies,EduSource Group,335128.08,Purchase of Supplies for Social Welfare,5,0
+TX-10870,2025-10-19,Social Welfare,Maintenance,HealCare Solutions,429802.44,Purchase of Maintenance for Social Welfare,2,0
+TX-10871,2025-06-15,Education,Maintenance,Shadow Consulting,49500.0,Purchase of Maintenance for Education,2,0
+TX-10872,2025-11-30,Defense,Consulting Services,Urban Builders Inc,76385.38,Purchase of Consulting Services for Defense,4,0
+TX-10873,2025-05-03,Agriculture,Maintenance,HealCare Solutions,371444.36,Purchase of Maintenance for Agriculture,2,0
+TX-10874,2025-06-13,Defense,New Construction,Global Tech Ltd,188147.44,Purchase of New Construction for Defense,3,0
+TX-10875,2025-11-05,Education,Maintenance,Global Tech Ltd,219392.54,Purchase of Maintenance for Education,4,0
+TX-10876,2025-04-11,Infrastructure,New Construction,Urban Builders Inc,255619.31,Purchase of New Construction for Infrastructure,4,0
+TX-10877,2025-01-17,Healthcare,Supplies,Urban Builders Inc,231107.36,Purchase of Supplies for Healthcare,3,0
+TX-10878,2025-07-27,Healthcare,Maintenance,HealCare Solutions,426710.59,Purchase of Maintenance for Healthcare,2,0
+TX-10879,2025-11-18,Healthcare,Supplies,Swift Logistics,17715.63,Purchase of Supplies for Healthcare,3,0
+TX-10880,2025-02-27,Healthcare,Consulting Services,Urban Builders Inc,455421.94,Purchase of Consulting Services for Healthcare,5,0
+TX-10881,2025-11-23,Defense,Equipment,HealCare Solutions,296238.15,Purchase of Equipment for Defense,3,0
+TX-10882,2025-09-23,Agriculture,Maintenance,HealCare Solutions,478001.95,Purchase of Maintenance for Agriculture,1,0
+TX-10883,2025-11-11,Defense,Supplies,Global Tech Ltd,217482.13,Purchase of Supplies for Defense,4,0
+TX-10884,2025-08-29,Social Welfare,New Construction,EduSource Group,135292.85,Purchase of New Construction for Social Welfare,3,0
+TX-10885,2025-09-22,Infrastructure,Consulting Services,Global Tech Ltd,225324.55,Purchase of Consulting Services for Infrastructure,2,0
+TX-10886,2025-06-14,Healthcare,New Construction,HealCare Solutions,247186.21,Purchase of New Construction for Healthcare,4,0
+TX-10887,2025-07-11,Agriculture,Equipment,EduSource Group,498897.02,Purchase of Equipment for Agriculture,4,0
+TX-10888,2025-10-04,Social Welfare,Equipment,HealCare Solutions,118763.33,Purchase of Equipment for Social Welfare,3,0
+TX-10889,2025-01-25,Defense,Consulting Services,Urban Builders Inc,211202.95,Purchase of Consulting Services for Defense,2,0
+TX-10890,2025-08-07,Infrastructure,Supplies,Modern Roads Co,394903.76,Purchase of Supplies for Infrastructure,3,0
+TX-10891,2025-05-25,Healthcare,New Construction,Urban Builders Inc,392059.26,Purchase of New Construction for Healthcare,4,0
+TX-10892,2025-09-17,Infrastructure,Supplies,EduSource Group,495643.35,Purchase of Supplies for Infrastructure,4,0
+TX-10893,2025-05-18,Defense,Equipment,Swift Logistics,100000.0,Purchase of Equipment for Defense,1,0
+TX-10894,2025-08-14,Education,Equipment,Global Tech Ltd,127990.96,Purchase of Equipment for Education,3,0
+TX-10895,2025-01-29,Infrastructure,New Construction,Urban Builders Inc,476801.78,Purchase of New Construction for Infrastructure,3,0
+TX-10896,2025-05-18,Infrastructure,Supplies,HealCare Solutions,77584.76,Purchase of Supplies for Infrastructure,5,0
+TX-10897,2025-11-21,Infrastructure,Consulting Services,Swift Logistics,97310.74,Purchase of Consulting Services for Infrastructure,3,0
+TX-10898,2025-03-10,Social Welfare,Consulting Services,Modern Roads Co,79075.0,Purchase of Consulting Services for Social Welfare,3,0
+TX-10899,2025-01-01,Education,Equipment,Swift Logistics,198967.46,Purchase of Equipment for Education,1,0
+TX-10900,2025-05-24,Social Welfare,Consulting Services,Global Tech Ltd,169735.5,Purchase of Consulting Services for Social Welfare,2,0
+TX-10901,2025-04-26,Social Welfare,Supplies,EduSource Group,470928.49,Purchase of Supplies for Social Welfare,4,0
+TX-10902,2025-07-08,Defense,Consulting Services,EduSource Group,228563.88,Purchase of Consulting Services for Defense,3,0
+TX-10903,2025-05-09,Education,New Construction,Swift Logistics,243707.16,Purchase of New Construction for Education,1,0
+TX-10904,2025-07-09,Agriculture,Equipment,EduSource Group,330094.55,Purchase of Equipment for Agriculture,2,0
+TX-10905,2025-05-26,Agriculture,Consulting Services,Urban Builders Inc,250000.0,Purchase of Consulting Services for Agriculture,5,0
+TX-10906,2025-08-01,Healthcare,New Construction,Global Tech Ltd,356202.29,Purchase of New Construction for Healthcare,1,0
+TX-10907,2025-04-07,Agriculture,Maintenance,Urban Builders Inc,314624.39,Purchase of Maintenance for Agriculture,3,0
+TX-10908,2025-09-10,Infrastructure,Supplies,Swift Logistics,164223.79,Purchase of Supplies for Infrastructure,4,0
+TX-10909,2025-08-02,Agriculture,Equipment,Modern Roads Co,253558.09,Purchase of Equipment for Agriculture,4,0
+TX-10910,2025-03-15,Agriculture,New Construction,HealCare Solutions,431619.99,Purchase of New Construction for Agriculture,2,0
+TX-10911,2025-11-30,Education,New Construction,EduSource Group,181538.06,Purchase of New Construction for Education,5,0
+TX-10912,2025-07-16,Infrastructure,Consulting Services,Modern Roads Co,135971.06,Purchase of Consulting Services for Infrastructure,5,0
+TX-10913,2025-09-05,Infrastructure,Supplies,Swift Logistics,100000.0,Purchase of Supplies for Infrastructure,5,0
+TX-10914,2025-11-22,Healthcare,Equipment,Swift Logistics,472579.56,Purchase of Equipment for Healthcare,2,0
+TX-10915,2025-05-28,Infrastructure,New Construction,Modern Roads Co,55229.39,Purchase of New Construction for Infrastructure,4,0
+TX-10916,2025-06-27,Infrastructure,New Construction,Modern Roads Co,308047.16,Purchase of New Construction for Infrastructure,1,0
+TX-10917,2025-08-28,Social Welfare,New Construction,Global Tech Ltd,139213.78,Purchase of New Construction for Social Welfare,4,0
+TX-10918,2025-06-08,Education,New Construction,EduSource Group,281639.14,Purchase of New Construction for Education,2,0
+TX-10919,2025-04-07,Agriculture,Consulting Services,HealCare Solutions,400805.69,Purchase of Consulting Services for Agriculture,3,0
+TX-10920,2025-11-08,Infrastructure,New Construction,HealCare Solutions,481074.78,Purchase of New Construction for Infrastructure,5,0
+TX-10921,2025-08-07,Social Welfare,Maintenance,Modern Roads Co,466762.38,Purchase of Maintenance for Social Welfare,3,0
+TX-10922,2025-08-25,Infrastructure,Supplies,Urban Builders Inc,64230.83,Purchase of Supplies for Infrastructure,3,0
+TX-10923,2025-09-26,Agriculture,Equipment,HealCare Solutions,262420.0,Purchase of Equipment for Agriculture,1,0
+TX-10924,2025-03-25,Healthcare,Maintenance,Urban Builders Inc,114153.78,Purchase of Maintenance for Healthcare,4,0
+TX-10925,2025-03-09,Education,New Construction,Modern Roads Co,105663.54,Purchase of New Construction for Education,3,0
+TX-10926,2025-02-06,Defense,Supplies,Modern Roads Co,465819.0,Purchase of Supplies for Defense,2,0
+TX-10927,2025-05-04,Healthcare,Consulting Services,EduSource Group,205007.45,Purchase of Consulting Services for Healthcare,3,0
+TX-10928,2025-04-06,Education,Consulting Services,Urban Builders Inc,143094.73,Purchase of Consulting Services for Education,5,0
+TX-10929,2025-11-05,Healthcare,Supplies,Urban Builders Inc,250167.04,Purchase of Supplies for Healthcare,3,0
+TX-10930,2025-03-31,Healthcare,Supplies,EduSource Group,322783.21,Purchase of Supplies for Healthcare,1,0
+TX-10931,2025-10-04,Agriculture,Supplies,Global Tech Ltd,463535.66,Purchase of Supplies for Agriculture,2,0
+TX-10932,2025-12-01,Healthcare,Maintenance,HealCare Solutions,80195.48,Purchase of Maintenance for Healthcare,1,0
+TX-10933,2025-02-22,Agriculture,New Construction,Swift Logistics,113907.34,Purchase of New Construction for Agriculture,5,0
+TX-10934,2025-06-30,Social Welfare,Consulting Services,Swift Logistics,321130.29,Purchase of Consulting Services for Social Welfare,5,0
+TX-10935,2025-10-10,Education,New Construction,HealCare Solutions,379347.55,Purchase of New Construction for Education,2,0
+TX-10936,2025-02-20,Healthcare,Maintenance,Global Tech Ltd,111050.15,Purchase of Maintenance for Healthcare,2,0
+TX-10937,2025-06-10,Agriculture,Maintenance,Global Tech Ltd,77462.21,Purchase of Maintenance for Agriculture,5,0
+TX-10938,2025-06-15,Social Welfare,Supplies,Shadow Consulting,49500.0,Purchase of Supplies for Social Welfare,4,0
+TX-10939,2025-01-18,Infrastructure,Supplies,Swift Logistics,306492.89,Purchase of Supplies for Infrastructure,5,0
+TX-10940,2025-08-08,Healthcare,New Construction,Modern Roads Co,35551.37,Purchase of New Construction for Healthcare,4,0
+TX-10941,2025-07-09,Defense,Equipment,Urban Builders Inc,26945.11,Purchase of Equipment for Defense,2,0
+TX-10942,2025-05-04,Infrastructure,Maintenance,Swift Logistics,98960.37,Purchase of Maintenance for Infrastructure,3,0
+TX-10943,2025-10-12,Defense,Maintenance,Global Tech Ltd,7557.2,Purchase of Maintenance for Defense,4,0
+TX-10944,2025-04-24,Defense,Maintenance,EduSource Group,101351.04,Purchase of Maintenance for Defense,3,0
+TX-10945,2025-07-16,Education,Maintenance,HealCare Solutions,137068.73,Purchase of Maintenance for Education,2,0
+TX-10946,2025-02-09,Education,Equipment,HealCare Solutions,273193.71,Purchase of Equipment for Education,3,0
+TX-10947,2025-07-09,Education,New Construction,HealCare Solutions,336584.29,Purchase of New Construction for Education,1,0
+TX-10948,2025-03-28,Agriculture,New Construction,HealCare Solutions,360752.58,Purchase of New Construction for Agriculture,1,0
+TX-10949,2025-04-03,Agriculture,Consulting Services,Urban Builders Inc,387632.87,Purchase of Consulting Services for Agriculture,4,0
+TX-10950,2025-10-02,Social Welfare,Maintenance,Urban Builders Inc,92787.39,Purchase of Maintenance for Social Welfare,3,0
+TX-10951,2025-10-04,Defense,Maintenance,HealCare Solutions,461810.63,Purchase of Maintenance for Defense,4,0
+TX-10952,2025-11-11,Infrastructure,Consulting Services,Modern Roads Co,352247.16,Purchase of Consulting Services for Infrastructure,3,0
+TX-10953,2025-08-08,Social Welfare,Equipment,Global Tech Ltd,275261.7,Purchase of Equipment for Social Welfare,1,0
+TX-10954,2025-04-05,Social Welfare,Consulting Services,Global Tech Ltd,381768.79,Purchase of Consulting Services for Social Welfare,3,0
+TX-10955,2025-01-03,Education,Equipment,EduSource Group,36116.54,Purchase of Equipment for Education,1,0
+TX-10956,2025-01-03,Social Welfare,Maintenance,EduSource Group,393166.4,Purchase of Maintenance for Social Welfare,4,0
+TX-10957,2025-04-30,Defense,New Construction,Global Tech Ltd,167491.25,Purchase of New Construction for Defense,3,0
+TX-10958,2025-06-24,Education,Consulting Services,EduSource Group,458829.52,Purchase of Consulting Services for Education,5,0
+TX-10959,2025-06-27,Defense,Supplies,Urban Builders Inc,456315.19,Purchase of Supplies for Defense,1,0
+TX-10960,2025-08-28,Healthcare,Consulting Services,EduSource Group,94160.35,Purchase of Consulting Services for Healthcare,2,0
+TX-10961,2025-04-28,Social Welfare,Consulting Services,EduSource Group,250000.0,Purchase of Consulting Services for Social Welfare,4,0
+TX-10962,2025-11-30,Defense,New Construction,EduSource Group,79460.78,Purchase of New Construction for Defense,5,0
+TX-10963,2025-04-07,Infrastructure,Equipment,EduSource Group,14549.21,Purchase of Equipment for Infrastructure,4,0
+TX-10964,2025-10-03,Agriculture,Equipment,Swift Logistics,258457.05,Purchase of Equipment for Agriculture,2,0
+TX-10965,2025-07-23,Healthcare,Maintenance,Global Tech Ltd,209853.44,Purchase of Maintenance for Healthcare,4,0
+TX-10966,2025-11-13,Agriculture,Equipment,Modern Roads Co,472635.22,Purchase of Equipment for Agriculture,4,0
+TX-10967,2025-11-04,Social Welfare,Consulting Services,Swift Logistics,87856.2,Purchase of Consulting Services for Social Welfare,3,0
+TX-10968,2025-02-05,Social Welfare,Maintenance,Urban Builders Inc,486105.57,Purchase of Maintenance for Social Welfare,5,0
+TX-10969,2025-07-03,Social Welfare,Consulting Services,Swift Logistics,393573.25,Purchase of Consulting Services for Social Welfare,3,0
+TX-10970,2025-11-27,Agriculture,Supplies,Global Tech Ltd,364541.34,Purchase of Supplies for Agriculture,2,0
+TX-10971,2025-11-08,Defense,New Construction,Swift Logistics,288721.08,Purchase of New Construction for Defense,2,0
+TX-10972,2025-06-15,Education,New Construction,Shadow Consulting,49500.0,Purchase of New Construction for Education,3,0
+TX-10973,2025-12-24,Infrastructure,Consulting Services,Global Tech Ltd,82574.83,Purchase of Consulting Services for Infrastructure,1,0
+TX-10974,2025-12-03,Social Welfare,New Construction,Swift Logistics,99109.7,Purchase of New Construction for Social Welfare,5,0
+TX-10975,2025-09-15,Infrastructure,Equipment,EduSource Group,345491.83,Purchase of Equipment for Infrastructure,3,0
+TX-10976,2025-03-27,Healthcare,Maintenance,Global Tech Ltd,284260.57,Purchase of Maintenance for Healthcare,4,0
+TX-10977,2025-07-26,Infrastructure,Equipment,Swift Logistics,43690.33,Purchase of Equipment for Infrastructure,1,0
+TX-10978,2025-06-04,Education,Maintenance,Urban Builders Inc,180954.06,Purchase of Maintenance for Education,5,0
+TX-10979,2025-04-29,Defense,Consulting Services,EduSource Group,113722.18,Purchase of Consulting Services for Defense,1,0
+TX-10980,2025-07-20,Social Welfare,Consulting Services,HealCare Solutions,247819.36,Purchase of Consulting Services for Social Welfare,1,0
+TX-10981,2025-11-13,Healthcare,New Construction,Global Tech Ltd,396406.85,Purchase of New Construction for Healthcare,5,0
+TX-10982,2025-04-02,Education,Consulting Services,HealCare Solutions,469806.76,Purchase of Consulting Services for Education,1,0
+TX-10983,2025-11-22,Healthcare,Equipment,HealCare Solutions,66337.57,Purchase of Equipment for Healthcare,5,0
+TX-10984,2025-12-12,Healthcare,Consulting Services,Urban Builders Inc,33945.27,Purchase of Consulting Services for Healthcare,2,0
+TX-10985,2025-03-20,Healthcare,Supplies,Swift Logistics,43885.2,Purchase of Supplies for Healthcare,1,0
+TX-10986,2025-12-07,Social Welfare,Maintenance,Swift Logistics,57407.83,Purchase of Maintenance for Social Welfare,2,0
+TX-10987,2025-01-24,Agriculture,Maintenance,Swift Logistics,467714.72,Purchase of Maintenance for Agriculture,2,0
+TX-10988,2025-06-02,Infrastructure,Supplies,Modern Roads Co,311820.6,Purchase of Supplies for Infrastructure,4,0
+TX-10989,2025-12-29,Defense,Consulting Services,HealCare Solutions,174938.76,Purchase of Consulting Services for Defense,1,0
+TX-10990,2025-08-20,Education,Maintenance,Modern Roads Co,495405.64,Purchase of Maintenance for Education,3,0
+TX-10991,2025-08-31,Infrastructure,Equipment,Modern Roads Co,195758.6,Purchase of Equipment for Infrastructure,4,0
+TX-10992,2025-07-26,Agriculture,Equipment,Urban Builders Inc,46357.14,Purchase of Equipment for Agriculture,3,0
+TX-10993,2025-01-20,Agriculture,New Construction,Swift Logistics,254335.74,Purchase of New Construction for Agriculture,2,0
+TX-10994,2025-07-07,Social Welfare,New Construction,Swift Logistics,228926.11,Purchase of New Construction for Social Welfare,2,0
+TX-10995,2025-03-31,Healthcare,Consulting Services,HealCare Solutions,495555.75,Purchase of Consulting Services for Healthcare,3,0
+TX-10996,2025-02-27,Healthcare,Consulting Services,Swift Logistics,70953.6,Purchase of Consulting Services for Healthcare,5,0
+TX-10997,2025-07-12,Infrastructure,Equipment,Global Tech Ltd,107150.03,Purchase of Equipment for Infrastructure,3,0
+TX-10998,2025-12-11,Agriculture,New Construction,EduSource Group,248793.35,Purchase of New Construction for Agriculture,1,0
+TX-10999,2025-04-02,Defense,New Construction,Global Tech Ltd,222409.94,Purchase of New Construction for Defense,1,0
